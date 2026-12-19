@@ -940,3 +940,69 @@ Antes de commitar, conferi que não há chaves ou segredos em `testlink/` e `cyp
 1. `test(e2e): fill optional signup fields in registration test`
 2. `docs(testlink): add TestLink environment and WebCom exports`
 3. `docs: record manual test execution and evidence`
+
+---
+
+## Antonio
+
+Git Issues
+
+## Claude
+
+Usei o template do slide 6.1 da Aula I (Describe the bug, Severity, Steps to reproduce, Current behavior, Expected behavior, Screenshots, ambiente), em português, e rascunhei 5 issues:
+
+- [Bug] RF02 - Descrição do produto não é exibida (Medium, label `bug`)
+- [Bug] RF03 - Carrinho aceita quantidade zero (Medium, `bug`)
+- [Bug] API - Status HTTP 200 em respostas de erro (Low, `bug`)
+- [Bug] API - JSON enviado com Content-Type text/html (Low, `bug`)
+- [Melhoria] RF02 - Pesquisa sem resultado não exibe mensagem (Low, `enhancement`)
+
+Os prints apontam para os arquivos em `Documentos/evidencias/` pelo link fixo do commit `f6ecaa9`, que continua válido mesmo depois que a branch for apagada. Para as imagens aparecerem, a branch precisa estar no GitHub antes das issues.
+
+## Antonio
+
+Mas precisamos identificar isso no readme e onde convir para q o professor entenda onde esta tbm
+
+## Claude
+
+Proposta: depois de criar as issues, reescrever o `README.md` (ainda é o do repositório da aula) como índice da entrega, com um item por parte do enunciado e onde ela está: plano, casos manuais, TestLink (exports e relatório), evidências, automação E2E, testes de API, pipeline, bug reports com o link de cada issue, parecer, JMeter e a transcrição. As issues também ficam citadas nas notas das execuções que falharam no TestLink e no parecer.
+
+---
+
+## Antonio
+
+Pode
+
+## Claude
+
+Push da branch (`248d250..f6ecaa9`) e 5 issues criadas no repositório:
+
+- #2 [Bug] RF02 - Descrição do produto não é exibida (DEF-01)
+- #3 [Bug] RF03 - Carrinho aceita quantidade zero (DEF-02)
+- #4 [Bug] API - Status HTTP 200 em respostas de erro (DEF-03)
+- #5 [Bug] API - JSON enviado com Content-Type text/html (DEF-04)
+- #6 [Melhoria] RF02 - Pesquisa sem resultado não exibe mensagem (MEL-01)
+
+Conferido que o link fixo das imagens responde e entrega o JPEG.
+
+---
+
+## Antonio
+
+pode
+
+## Claude
+
+- `README.md` reescrito como índice da entrega: tabela "Onde está cada parte da entrega" (plano, casos, automação, API, pipeline, relatório do TestLink, evidências, issues, parecer e JMeter pendentes, transcrição), resultado da execução manual por requisito, tabela das issues #2 a #6 com severidade e origem, lista dos specs e como rodar (Node 22, Chrome, aviso do 403 do Cloudflare na pipeline).
+- `package.json`: nome `testewebcom`, descrição do projeto, links do repositório do Isaque, autores da dupla; removido `main: index.js`, que apontava para um arquivo inexistente. `package-lock.json` atualizado só no nome.
+- TestLink: o link da issue entrou nas notas de WC-5, WC-6 e WC-8 (#2), WC-12 (#3) e WC-7 (#6). Relatório de execução exportado de novo para `testlink/export/webcom-relatorio-execucao.pdf`.
+
+---
+
+## Antonio
+
+pode
+
+## Claude
+
+Commit `docs: turn README into delivery index and link issues` (README, package.json, package-lock.json, relatório do TestLink e esta transcrição) e push da branch, que atualiza o PR #1.
