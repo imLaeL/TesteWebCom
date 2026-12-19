@@ -1061,3 +1061,51 @@ Concordo
 - Parecer escrito em `Documentos/Parecer - WebCom.md`: decisão **Reprovado**, regra do plano, justificativa (#3 alto, #2 médio, #4/#5/#6 não bloqueiam), resultado por requisito, condição para nova avaliação (corrigido o #3, passa a Aprovado com Ressalvas) e links das evidências.
 - README: linha do parecer aponta para o arquivo e a tabela de issues mostra o #3 como High.
 - Commit e push para as imagens novas ficarem no GitHub antes de atualizar a issue #3 (título, severidade High, passos até o pedido confirmado e os 2 prints do exploratório).
+
+Commit `ab234f7 docs: add release verdict and zero-quantity order evidence` com push. Issue #3 atualizada: título "[Bug] RF03/RF04 - Quantidade zero é aceita e gera pedido de Rs. 0", severidade High com a justificativa, passos até o pedido confirmado e os 4 prints (conferido que a imagem nova abre).
+
+---
+
+## Antonio
+
+Pode sim, e vamos ter q rodar o JMeter por docker, tem no dockerhub?
+
+## Claude
+
+O Apache não publica imagem oficial do JMeter no Docker Hub; as que existem (justb4/jmeter, alpine/jmeter) são de terceiros. O JMeter do curso (`Sábado 05 (Aula II)/Softwares/jmeter`) é a versão 5.3.
+
+Opções:
+1. Dockerfile próprio a partir da imagem oficial `eclipse-temurin` (Java), baixando o JMeter do site da Apache com verificação do SHA-512. Quem clonar o repositório roda com `docker compose`, sem copiar nada à mão.
+2. Dockerfile a partir de `eclipse-temurin` copiando o JMeter 5.3 do curso, como no TestLink: precisa copiar a pasta (144 MB) antes, e ela fica fora do repositório.
+3. Imagem pronta de terceiros: mais rápido, mas é código que não controlamos.
+
+Recomendação: opção 1.
+
+---
+
+## Antonio
+
+Vamos de 1 mesmo, e explicando pq tomamos essa decisao
+
+## Claude
+
+Criada a pasta `jmeter/`:
+
+- `Dockerfile`: imagem oficial `eclipse-temurin:21-jre` + JMeter 5.6.3 baixado de archive.apache.org, com o SHA-512 da Apache fixado no arquivo (o build falha se o download não bater).
+- `docker-compose.yml`: roda o JMeter sem interface, com `.jtl`, log e relatório HTML em `resultados/`.
+- `webcom-carga.jmx`: 10 usuários com subida em 30 s, 50 ciclos de `GET /` e `GET /products`, pausa de 1 s e verificação do texto de cada página (uma página de bloqueio conta como erro). Usuários, ciclos e subida podem ser trocados com `-Jusers`, `-Jloops` e `-Jrampup`.
+- `README.md`: por que escolhemos o Dockerfile próprio (sem imagem oficial no Docker Hub; terceiros não verificáveis; cópia manual dos 144 MB do curso inviável no repositório), cenário, como rodar e resultado.
+
+Execução: teste rápido com 2 requisições sem erro, depois a carga completa. Resultado: **1000 requisições em 2 min 51 s, 3 erros (0,30%)**, média 414 ms, mediana 329 ms, P95 804 ms, P99 1185 ms, máximo 1402 ms, vazão 5,9 req/s. Os 3 erros foram `503 Service Unavailable` seguidos, entre 23:28:47 e 23:28:49 UTC, e o site voltou ao normal logo depois.
+
+O README principal passou a apontar para a pasta `jmeter/`.
+
+---
+
+## Antonio
+
+Vamos dommitar sim
+
+## Claude
+
+`jmeter/resultados/jmeter.log` adicionado ao `.gitignore`. Commit `test(perf): add JMeter load test with 1000 requests` com a pasta `jmeter/` (Dockerfile, compose, script, README, `.jtl` e relatório HTML), o README principal e esta transcrição, e push da branch.

@@ -20,7 +20,7 @@ Projeto para conclusão do módulo **Teste de Software para Sistemas Web** (Pós
 | 7. Evidências da execução manual | [Documentos/evidencias](Documentos/evidencias) |
 | 8. Bug reports e melhorias | GitHub Issues [#2 a #6](https://github.com/imLaeL/TesteWebCom/issues) (tabela abaixo) |
 | 9. Parecer final: **Reprovado** | [Documentos/Parecer - WebCom.md](<Documentos/Parecer - WebCom.md>) |
-| 10. Diferencial: teste de carga com JMeter | _pendente_ |
+| 10. Diferencial: teste de carga com JMeter (1000 requisições, Docker) | [jmeter](jmeter): script `webcom-carga.jmx`, [resultado e decisões](jmeter/README.md), relatório HTML em `jmeter/resultados/relatorio` |
 | Transcrição da conversa com o Claude | [Documentos/conversa-claude.md](Documentos/conversa-claude.md) e [Documentos/prompts.md](Documentos/prompts.md) |
 
 ## Resultado da execução manual

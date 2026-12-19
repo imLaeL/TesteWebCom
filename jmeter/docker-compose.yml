@@ -1,0 +1,11 @@
+services:
+  jmeter:
+    build: .
+    volumes:
+      - ./:/tests
+    # Non-GUI run: plan in webcom-carga.jmx, raw results in .jtl, HTML dashboard in report/
+    command: >
+      -n -t webcom-carga.jmx
+      -l resultados/webcom-carga.jtl
+      -j resultados/jmeter.log
+      -e -o resultados/relatorio
