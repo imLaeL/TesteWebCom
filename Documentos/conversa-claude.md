@@ -1111,3 +1111,45 @@ Vamos dommitar sim
 `jmeter/resultados/jmeter.log` adicionado ao `.gitignore`. Commit `test(perf): add JMeter load test with 1000 requests` com a pasta `jmeter/` (Dockerfile, compose, script, README, `.jtl` e relatório HTML), o README principal e esta transcrição, e push da branch.
 
 Correção: o `jmeter/jmeter.log` do teste rápido (gravado na raiz da pasta `jmeter/`, fora de `resultados/`) entrou no commit. O `.gitignore` passou a ignorar `jmeter/**/*.log`, o arquivo saiu do repositório e um commit de correção foi enviado.
+
+---
+
+## Antonio
+
+Pode
+
+## Claude
+
+Contas de teste apagadas pela API (`DELETE /api/deleteAccount`): `maria`, `joao` e `ana` (`.qa0812@example.com`) responderam "Account deleted!", e a consulta `getUserDetailByEmail` confirma "Account not found" para as três. A do `carlos` nunca existiu (o CT-RF01-04 impediu a criação), como a API confirma.
+
+---
+
+## Antonio
+
+Sim
+
+## Claude
+
+Texto novo do PR #1 gerado (título "test(webcom): deliver WebCom QA project from automation to release verdict" e as 4 seções: contexto, comportamento atual, comportamento esperado e regras de negócio) e salvo em `~/Desktop/pr-TesteWebCom-feat-automacao-webcom.txt`, substituindo o anterior.
+
+---
+
+## Antonio
+
+Mas essa pr é a primeira ainda?
+
+## Claude
+
+Não. O PR #1 já foi mergeado na `main` às 19:24 (pelo Antonio), só com os 5 primeiros commits (automação, API, pipeline e documentos). Os 7 commits feitos depois na mesma branch (TestLink, evidências, campos opcionais do cadastro, README como índice, parecer, JMeter e a correção do log) não estão na `main`. É preciso abrir um PR novo da mesma branch para a `main`.
+
+Refiz o texto do PR para cobrir só o que é novo (título "docs(webcom): record manual execution, bug reports, release verdict and load test") e salvei por cima em `~/Desktop/pr-TesteWebCom-feat-automacao-webcom.txt`.
+
+---
+
+## Antonio
+
+Ok pode da o push
+
+## Claude
+
+Commit `docs: update session transcript` com as anotações pendentes da transcrição e push da branch `feat/automacao-webcom`.
