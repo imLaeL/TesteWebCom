@@ -19,7 +19,7 @@ Projeto para conclusão do módulo **Teste de Software para Sistemas Web** (Pós
 | 6. Execução dos testes manuais (TestLink) | [testlink/export/webcom-relatorio-execucao.pdf](testlink/export/webcom-relatorio-execucao.pdf) |
 | 7. Evidências da execução manual | [Documentos/evidencias](Documentos/evidencias) |
 | 8. Bug reports e melhorias | GitHub Issues [#2 a #6](https://github.com/imLaeL/TesteWebCom/issues) (tabela abaixo) |
-| 9. Parecer final | _pendente_ |
+| 9. Parecer final: **Reprovado** | [Documentos/Parecer - WebCom.md](<Documentos/Parecer - WebCom.md>) |
 | 10. Diferencial: teste de carga com JMeter | _pendente_ |
 | Transcrição da conversa com o Claude | [Documentos/conversa-claude.md](Documentos/conversa-claude.md) e [Documentos/prompts.md](Documentos/prompts.md) |
 
@@ -43,7 +43,7 @@ Abertos no modelo do slide 6.1 (Bug Report) da Aula I.
 | Issue | Tipo | Severidade | Origem |
 |---|---|---|---|
 | [#2 Descrição do produto não é exibida](https://github.com/imLaeL/TesteWebCom/issues/2) | Bug | Medium | CT-RF02-01, 02 e 04 |
-| [#3 Carrinho aceita quantidade zero](https://github.com/imLaeL/TesteWebCom/issues/3) | Bug | Medium | CT-RF03-04 |
+| [#3 Quantidade zero é aceita e gera pedido de Rs. 0](https://github.com/imLaeL/TesteWebCom/issues/3) | Bug | High | CT-RF03-04 e teste exploratório |
 | [#4 Status HTTP 200 em respostas de erro](https://github.com/imLaeL/TesteWebCom/issues/4) | Bug | Low | Testes de API |
 | [#5 JSON enviado com Content-Type text/html](https://github.com/imLaeL/TesteWebCom/issues/5) | Bug | Low | Testes de API |
 | [#6 Pesquisa sem resultado não exibe mensagem](https://github.com/imLaeL/TesteWebCom/issues/6) | Melhoria | Low | CT-RF02-03 |
@@ -71,4 +71,4 @@ npx cypress run --browser chrome   # todos os testes, sem interface
 npx cypress open                   # interface do Cypress
 ```
 
-A pipeline roda os mesmos testes no Chrome a cada push e pull request. O site usa Cloudflare e às vezes bloqueia os servidores do GitHub com `403 Forbidden`; quando isso acontece, todos os testes falham juntos e basta rodar o job de novo.
+A pipeline roda os mesmos testes no Chrome a cada push e pull request. O site tem proteção contra robôs e às vezes barra os servidores do GitHub, respondendo `403 Forbidden` ou uma página de espera "One moment, please..." no lugar do site. Quando isso acontece, todos os testes falham juntos e basta rodar o job de novo.

@@ -1006,3 +1006,58 @@ pode
 ## Claude
 
 Commit `docs: turn README into delivery index and link issues` (README, package.json, package-lock.json, relatório do TestLink e esta transcrição) e push da branch, que atualiza o PR #1.
+
+Pipeline depois do push:
+
+- Run 50552202594 (push do `f6ecaa9`): falhou, 10 falhas e 2 puladas. O site devolveu a página de espera "One moment, please..." (proteção contra robôs) no lugar das páginas, então nenhum elemento foi encontrado. Mesma causa de ambiente do 403 visto antes, com outra resposta.
+- Run 50552427726 (push do `2432a31`): passou, 12 de 12 em 33 s.
+
+O aviso do README sobre a pipeline passou a citar as duas formas de bloqueio (403 e "One moment, please...").
+
+---
+
+## Antonio
+
+Vamos seguir pela ordem
+
+## Claude
+
+Parecer. O enunciado pede a decisão (Aprovado, Reprovado ou Aprovado com Ressalvas) com justificativa. O plano (seção 6) define a regra: Aprovado sem defeito crítico, alto ou médio aberto; Aprovado com Ressalvas sem crítico ou alto, mas com médios com contorno; Reprovado com crítico ou alto aberto, ou requisito que não pôde ser validado; baixos não impedem.
+
+Defeitos abertos: #2 e #3 médios, #4 e #5 baixos, nenhum crítico ou alto. Todos os requisitos foram validados (o RF02 foi validado e falhou em parte). Proposta de decisão: **Aprovado com Ressalvas**.
+
+Ponto em aberto: o #3 (quantidade zero) seria Alta se der para finalizar um pedido com quantidade 0 (o plano cita "valor incorreto no carrinho" como exemplo de Alta), o que mudaria o parecer para Reprovado. Sugestão: um teste exploratório rápido no Chrome antes de fechar o parecer.
+
+---
+
+## Antonio
+
+Vamos fazer
+
+## Claude
+
+Teste exploratório no Chrome, logado como Ana Costa e com o carrinho vazio: Blue Top com quantidade 0, "View Cart" e "Proceed To Checkout". O checkout aceitou e mostrou o resumo Blue Top Rs. 500, quantidade 0, total Rs. 0, **Total Amount Rs. 0** (print `Documentos/evidencias/exploratorio-qtd0-checkout.jpg`). "Place Order" abriu a página de pagamento sem nenhum aviso. Falta o pagamento: os dados do cartão fictício ficam com o Antonio.
+
+---
+
+## Antonio
+
+ cliquei em pagar kkk
+
+## Claude
+
+(O Antonio preencheu o cartão fictício e ele mesmo clicou em "Pay and Confirm Order".) O site confirmou o pedido de Rs. 0: página `/payment_done/0` com "ORDER PLACED!" e "Congratulations! Your order has been confirmed!" (print `Documentos/evidencias/exploratorio-qtd0-pedido.jpg`).
+
+Conclusão: o defeito #3 não fica só no carrinho. Um pedido sem nenhuma unidade e com valor zero passa por checkout e pagamento e é confirmado. Pelo plano, Alta é "falha em função principal, com contorno difícil" (exemplo: valor incorreto no carrinho), então proponho subir o #3 de Medium para **High**. Com um defeito alto aberto, a regra do plano leva o parecer para **Reprovado**.
+
+---
+
+## Antonio
+
+Concordo
+
+## Claude
+
+- Parecer escrito em `Documentos/Parecer - WebCom.md`: decisão **Reprovado**, regra do plano, justificativa (#3 alto, #2 médio, #4/#5/#6 não bloqueiam), resultado por requisito, condição para nova avaliação (corrigido o #3, passa a Aprovado com Ressalvas) e links das evidências.
+- README: linha do parecer aponta para o arquivo e a tabela de issues mostra o #3 como High.
+- Commit e push para as imagens novas ficarem no GitHub antes de atualizar a issue #3 (título, severidade High, passos até o pedido confirmado e os 2 prints do exploratório).
