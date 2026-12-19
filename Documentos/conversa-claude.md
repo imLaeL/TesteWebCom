@@ -1109,3 +1109,5 @@ Vamos dommitar sim
 ## Claude
 
 `jmeter/resultados/jmeter.log` adicionado ao `.gitignore`. Commit `test(perf): add JMeter load test with 1000 requests` com a pasta `jmeter/` (Dockerfile, compose, script, README, `.jtl` e relatório HTML), o README principal e esta transcrição, e push da branch.
+
+Correção: o `jmeter/jmeter.log` do teste rápido (gravado na raiz da pasta `jmeter/`, fora de `resultados/`) entrou no commit. O `.gitignore` passou a ignorar `jmeter/**/*.log`, o arquivo saiu do repositório e um commit de correção foi enviado.
