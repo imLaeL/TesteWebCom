@@ -26,6 +26,11 @@ describe("RF01 - Registro de usuário", () => {
     });
 
     signupPage.TitleMrs.check();
+    signupPage.BirthDay.select(user.birthDay);
+    signupPage.BirthMonth.select(user.birthMonth);
+    signupPage.BirthYear.select(user.birthYear);
+    signupPage.Newsletter.should("not.be.checked");
+    signupPage.SpecialOffers.should("not.be.checked");
     signupPage.Password.type(user.password);
     signupPage.FirstName.type(user.firstName);
     signupPage.LastName.type(user.lastName);
