@@ -1,0 +1,19 @@
+services:
+  db:
+    image: mariadb:10.3
+    command: --sql-mode=""
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+    volumes:
+      - dbdata:/var/lib/mysql
+  web:
+    build: .
+    ports:
+      - "127.0.0.1:8080:80"
+    volumes:
+      - ./testlink-1.9.0:/var/www/html
+      - ./custom_config.inc.php:/var/www/html/custom_config.inc.php:ro
+    depends_on:
+      - db
+volumes:
+  dbdata:

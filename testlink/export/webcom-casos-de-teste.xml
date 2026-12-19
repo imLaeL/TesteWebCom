@@ -1,0 +1,564 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="" >
+<node_order><![CDATA[]]></node_order>
+<details><![CDATA[]]> 
+</details><testsuite name="RF01 - Registro de usuário" >
+<node_order><![CDATA[1]]></node_order>
+<details><![CDATA[<p>Casos de teste do requisito RF01 - Registro de usuário.</p>]]> 
+</details>
+<testcase internalid="58" name="CT-RF01-01 - Cadastro com dados válidos">
+	<node_order><![CDATA[1]]></node_order>
+	<externalid><![CDATA[1]]></externalid>
+	<version><![CDATA[1]]></version>
+	<summary><![CDATA[<p>Verificar que um visitante cria uma conta informando nome, e-mail e senha válidos. Automatizado em Cypress (cypress/e2e).</p>]]></summary>
+	<preconditions><![CDATA[<p>Visitante não autenticado na página inicial https://automationexercise.com; clicar no menu "Signup / Login". Não existe conta com o e-mail "maria.qa0812@example.com".</p>]]></preconditions>
+	<execution_type><![CDATA[2]]></execution_type>
+	<importance><![CDATA[3]]></importance>
+<steps>
+<step>
+	<step_number><![CDATA[1]]></step_number>
+	<actions><![CDATA[<p>Em "New User Signup!", preencher "Name" = "Maria Silva" e "Email Address" = "maria.qa0812@example.com" e clicar em "Signup"</p>]]></actions>
+	<expectedresults><![CDATA[<p>Abre o formulário "Enter Account Information"</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+
+<step>
+	<step_number><![CDATA[2]]></step_number>
+	<actions><![CDATA[<p>Selecionar o título "Mrs.", selecionar "10", "May" e "1990" em "Date of Birth", manter desmarcadas as opções "Sign up for our newsletter!" e "Receive special offers from our partners!" e deixar "Company" e "Address 2" em branco. Preencher "Password" = "Senha@123". Preencher "First name" e "Last name", "Address" = "100 Main Street", selecionar "Canada" em "Country", "State" = "Ontario", "City" = "Toronto", "Zipcode" = "M5V 2T6" e "Mobile Number" = "4165550100" (First name "Maria", Last name "Silva")</p>]]></actions>
+	<expectedresults><![CDATA[<p>Campos aceitam os valores</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+
+<step>
+	<step_number><![CDATA[3]]></step_number>
+	<actions><![CDATA[<p>Clicar em "Create Account"</p>]]></actions>
+	<expectedresults><![CDATA[<p>Exibe a mensagem "Account Created!"</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+
+<step>
+	<step_number><![CDATA[4]]></step_number>
+	<actions><![CDATA[<p>Clicar em "Continue"</p>]]></actions>
+	<expectedresults><![CDATA[<p>O topo da página exibe "Logged in as Maria Silva"</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+</steps>
+	<requirements>
+		<requirement>
+			<req_spec_title><![CDATA[Requisitos do WebCom]]></req_spec_title>
+			<doc_id><![CDATA[RF01]]></doc_id>
+			<title><![CDATA[Registro de usuário]]></title>
+		</requirement>
+	</requirements>
+</testcase>
+
+<testcase internalid="64" name="CT-RF01-02 - Cadastro com e-mail já existente">
+	<node_order><![CDATA[2]]></node_order>
+	<externalid><![CDATA[2]]></externalid>
+	<version><![CDATA[1]]></version>
+	<summary><![CDATA[<p>Verificar que o site impede o cadastro com e-mail já usado por outra conta. Automatizado em Cypress (cypress/e2e).</p>]]></summary>
+	<preconditions><![CDATA[<p>Visitante não autenticado na página inicial https://automationexercise.com; clicar no menu "Signup / Login". Já existe conta com o e-mail "joao.qa0812@example.com".</p>]]></preconditions>
+	<execution_type><![CDATA[2]]></execution_type>
+	<importance><![CDATA[3]]></importance>
+<steps>
+<step>
+	<step_number><![CDATA[1]]></step_number>
+	<actions><![CDATA[<p>Em "New User Signup!", preencher "Name" = "João Souza" e "Email Address" = "joao.qa0812@example.com"</p>]]></actions>
+	<expectedresults><![CDATA[<p>Campos aceitam os valores</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+
+<step>
+	<step_number><![CDATA[2]]></step_number>
+	<actions><![CDATA[<p>Clicar em "Signup"</p>]]></actions>
+	<expectedresults><![CDATA[<p>Exibe a mensagem "Email Address already exist!" e o formulário "Enter Account Information" não é aberto</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+</steps>
+	<requirements>
+		<requirement>
+			<req_spec_title><![CDATA[Requisitos do WebCom]]></req_spec_title>
+			<doc_id><![CDATA[RF01]]></doc_id>
+			<title><![CDATA[Registro de usuário]]></title>
+		</requirement>
+	</requirements>
+</testcase>
+
+<testcase internalid="68" name="CT-RF01-03 - Cadastro com e-mail em formato inválido">
+	<node_order><![CDATA[3]]></node_order>
+	<externalid><![CDATA[3]]></externalid>
+	<version><![CDATA[1]]></version>
+	<summary><![CDATA[<p>Verificar que o cadastro não avança com e-mail sem "@".</p>]]></summary>
+	<preconditions><![CDATA[<p>Visitante não autenticado na página inicial https://automationexercise.com; clicar no menu "Signup / Login".</p>]]></preconditions>
+	<execution_type><![CDATA[1]]></execution_type>
+	<importance><![CDATA[2]]></importance>
+<steps>
+<step>
+	<step_number><![CDATA[1]]></step_number>
+	<actions><![CDATA[<p>Em "New User Signup!", preencher "Name" = "Maria Silva" e "Email Address" = "maria.example.com"</p>]]></actions>
+	<expectedresults><![CDATA[<p>Campos aceitam a digitação</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+
+<step>
+	<step_number><![CDATA[2]]></step_number>
+	<actions><![CDATA[<p>Clicar em "Signup"</p>]]></actions>
+	<expectedresults><![CDATA[<p>O navegador sinaliza que o e-mail é inválido por não conter "@" e o formulário "Enter Account Information" não é aberto</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+</steps>
+	<requirements>
+		<requirement>
+			<req_spec_title><![CDATA[Requisitos do WebCom]]></req_spec_title>
+			<doc_id><![CDATA[RF01]]></doc_id>
+			<title><![CDATA[Registro de usuário]]></title>
+		</requirement>
+	</requirements>
+</testcase>
+
+<testcase internalid="72" name="CT-RF01-04 - Cadastro sem senha">
+	<node_order><![CDATA[4]]></node_order>
+	<externalid><![CDATA[4]]></externalid>
+	<version><![CDATA[1]]></version>
+	<summary><![CDATA[<p>Verificar que a conta não é criada sem senha.</p>]]></summary>
+	<preconditions><![CDATA[<p>Visitante não autenticado na página inicial https://automationexercise.com; clicar no menu "Signup / Login". Não existe conta com o e-mail "carlos.qa0812@example.com".</p>]]></preconditions>
+	<execution_type><![CDATA[1]]></execution_type>
+	<importance><![CDATA[3]]></importance>
+<steps>
+<step>
+	<step_number><![CDATA[1]]></step_number>
+	<actions><![CDATA[<p>Em "New User Signup!", preencher "Name" = "Carlos Lima" e "Email Address" = "carlos.qa0812@example.com" e clicar em "Signup"</p>]]></actions>
+	<expectedresults><![CDATA[<p>Abre o formulário "Enter Account Information"</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+
+<step>
+	<step_number><![CDATA[2]]></step_number>
+	<actions><![CDATA[<p>Selecionar o título "Mr.", selecionar "10", "May" e "1990" em "Date of Birth", manter desmarcadas as opções "Sign up for our newsletter!" e "Receive special offers from our partners!" e deixar "Company" e "Address 2" em branco. Preencher "First name" e "Last name", "Address" = "100 Main Street", selecionar "Canada" em "Country", "State" = "Ontario", "City" = "Toronto", "Zipcode" = "M5V 2T6" e "Mobile Number" = "4165550100" (First name "Carlos", Last name "Lima"), deixando "Password" vazio</p>]]></actions>
+	<expectedresults><![CDATA[<p>Campos aceitam os valores</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+
+<step>
+	<step_number><![CDATA[3]]></step_number>
+	<actions><![CDATA[<p>Clicar em "Create Account"</p>]]></actions>
+	<expectedresults><![CDATA[<p>O navegador sinaliza que "Password" é obrigatório e a conta não é criada</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+</steps>
+	<requirements>
+		<requirement>
+			<req_spec_title><![CDATA[Requisitos do WebCom]]></req_spec_title>
+			<doc_id><![CDATA[RF01]]></doc_id>
+			<title><![CDATA[Registro de usuário]]></title>
+		</requirement>
+	</requirements>
+</testcase>
+</testsuite><testsuite name="RF02 - Pesquisa e visualização de produtos" >
+<node_order><![CDATA[2]]></node_order>
+<details><![CDATA[<p>Casos de teste do requisito RF02 - Pesquisa e visualização de produtos.</p>]]> 
+</details>
+<testcase internalid="78" name="CT-RF02-01 - Pesquisa pelo nome completo do produto">
+	<node_order><![CDATA[1]]></node_order>
+	<externalid><![CDATA[5]]></externalid>
+	<version><![CDATA[1]]></version>
+	<summary><![CDATA[<p>Verificar que a busca pelo nome completo exibe o produto com nome, preço e descrição. Automatizado em Cypress (cypress/e2e).</p>]]></summary>
+	<preconditions><![CDATA[<p>Usuário na página https://automationexercise.com/products.</p>]]></preconditions>
+	<execution_type><![CDATA[2]]></execution_type>
+	<importance><![CDATA[2]]></importance>
+<steps>
+<step>
+	<step_number><![CDATA[1]]></step_number>
+	<actions><![CDATA[<p>Digitar "Blue Top" no campo "Search Product" e clicar na lupa</p>]]></actions>
+	<expectedresults><![CDATA[<p>Exibe o título "Searched Products"</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+
+<step>
+	<step_number><![CDATA[2]]></step_number>
+	<actions><![CDATA[<p>Conferir o produto listado</p>]]></actions>
+	<expectedresults><![CDATA[<p>Exibe "Blue Top" com preço "Rs. 500" e um texto de descrição do produto</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+</steps>
+	<requirements>
+		<requirement>
+			<req_spec_title><![CDATA[Requisitos do WebCom]]></req_spec_title>
+			<doc_id><![CDATA[RF02]]></doc_id>
+			<title><![CDATA[Pesquisa e visualização de produtos]]></title>
+		</requirement>
+	</requirements>
+</testcase>
+
+<testcase internalid="82" name="CT-RF02-02 - Pesquisa por termo parcial">
+	<node_order><![CDATA[2]]></node_order>
+	<externalid><![CDATA[6]]></externalid>
+	<version><![CDATA[1]]></version>
+	<summary><![CDATA[<p>Verificar que a busca por parte do nome retorna os produtos correspondentes.</p>]]></summary>
+	<preconditions><![CDATA[<p>Usuário na página https://automationexercise.com/products.</p>]]></preconditions>
+	<execution_type><![CDATA[1]]></execution_type>
+	<importance><![CDATA[2]]></importance>
+<steps>
+<step>
+	<step_number><![CDATA[1]]></step_number>
+	<actions><![CDATA[<p>Digitar "Top" no campo "Search Product" e clicar na lupa</p>]]></actions>
+	<expectedresults><![CDATA[<p>Exibe o título "Searched Products"</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+
+<step>
+	<step_number><![CDATA[2]]></step_number>
+	<actions><![CDATA[<p>Conferir a lista de resultados</p>]]></actions>
+	<expectedresults><![CDATA[<p>Contém "Blue Top" e "Winter Top"; todo produto tem "Top" no nome ou na categoria e exibe nome, preço e descrição</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+</steps>
+	<requirements>
+		<requirement>
+			<req_spec_title><![CDATA[Requisitos do WebCom]]></req_spec_title>
+			<doc_id><![CDATA[RF02]]></doc_id>
+			<title><![CDATA[Pesquisa e visualização de produtos]]></title>
+		</requirement>
+	</requirements>
+</testcase>
+
+<testcase internalid="86" name="CT-RF02-03 - Pesquisa por produto inexistente">
+	<node_order><![CDATA[3]]></node_order>
+	<externalid><![CDATA[7]]></externalid>
+	<version><![CDATA[1]]></version>
+	<summary><![CDATA[<p>Verificar o comportamento da busca sem resultados.</p>]]></summary>
+	<preconditions><![CDATA[<p>Usuário na página https://automationexercise.com/products.</p>]]></preconditions>
+	<execution_type><![CDATA[1]]></execution_type>
+	<importance><![CDATA[1]]></importance>
+<steps>
+<step>
+	<step_number><![CDATA[1]]></step_number>
+	<actions><![CDATA[<p>Digitar "xyz123abc" no campo "Search Product" e clicar na lupa</p>]]></actions>
+	<expectedresults><![CDATA[<p>Exibe o título "Searched Products"</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+
+<step>
+	<step_number><![CDATA[2]]></step_number>
+	<actions><![CDATA[<p>Conferir a lista de resultados</p>]]></actions>
+	<expectedresults><![CDATA[<p>Nenhum produto é listado e não aparece mensagem de erro técnico</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+</steps>
+	<requirements>
+		<requirement>
+			<req_spec_title><![CDATA[Requisitos do WebCom]]></req_spec_title>
+			<doc_id><![CDATA[RF02]]></doc_id>
+			<title><![CDATA[Pesquisa e visualização de produtos]]></title>
+		</requirement>
+	</requirements>
+</testcase>
+
+<testcase internalid="90" name="CT-RF02-04 - Visualização dos detalhes do produto">
+	<node_order><![CDATA[4]]></node_order>
+	<externalid><![CDATA[8]]></externalid>
+	<version><![CDATA[1]]></version>
+	<summary><![CDATA[<p>Verificar que a página de detalhes exibe as informações do produto selecionado. Automatizado em Cypress (cypress/e2e).</p>]]></summary>
+	<preconditions><![CDATA[<p>Usuário na página https://automationexercise.com/products.</p>]]></preconditions>
+	<execution_type><![CDATA[2]]></execution_type>
+	<importance><![CDATA[2]]></importance>
+<steps>
+<step>
+	<step_number><![CDATA[1]]></step_number>
+	<actions><![CDATA[<p>Clicar em "View Product" no produto "Blue Top"</p>]]></actions>
+	<expectedresults><![CDATA[<p>Abre a página "/product_details/1"</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+
+<step>
+	<step_number><![CDATA[2]]></step_number>
+	<actions><![CDATA[<p>Conferir as informações exibidas</p>]]></actions>
+	<expectedresults><![CDATA[<p>Exibe "Blue Top", "Rs. 500", "Category: Women > Tops", "Availability: In Stock", "Condition: New", "Brand: Polo" e um texto de descrição do produto</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+</steps>
+	<requirements>
+		<requirement>
+			<req_spec_title><![CDATA[Requisitos do WebCom]]></req_spec_title>
+			<doc_id><![CDATA[RF02]]></doc_id>
+			<title><![CDATA[Pesquisa e visualização de produtos]]></title>
+		</requirement>
+	</requirements>
+</testcase>
+</testsuite><testsuite name="RF03 - Adição de itens ao carrinho de compras" >
+<node_order><![CDATA[3]]></node_order>
+<details><![CDATA[<p>Casos de teste do requisito RF03 - Adição de itens ao carrinho de compras.</p>]]> 
+</details>
+<testcase internalid="95" name="CT-RF03-01 - Adicionar um produto ao carrinho">
+	<node_order><![CDATA[1]]></node_order>
+	<externalid><![CDATA[9]]></externalid>
+	<version><![CDATA[1]]></version>
+	<summary><![CDATA[<p>Verificar que um produto adicionado pela página de detalhes aparece corretamente no carrinho. Automatizado em Cypress (cypress/e2e).</p>]]></summary>
+	<preconditions><![CDATA[<p>Carrinho vazio. Usuário na página https://automationexercise.com/product_details/1 (Blue Top).</p>]]></preconditions>
+	<execution_type><![CDATA[2]]></execution_type>
+	<importance><![CDATA[3]]></importance>
+<steps>
+<step>
+	<step_number><![CDATA[1]]></step_number>
+	<actions><![CDATA[<p>Manter "Quantity" = "1" e clicar em "Add to cart"</p>]]></actions>
+	<expectedresults><![CDATA[<p>Exibe a janela "Added!"</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+
+<step>
+	<step_number><![CDATA[2]]></step_number>
+	<actions><![CDATA[<p>Clicar em "View Cart"</p>]]></actions>
+	<expectedresults><![CDATA[<p>O carrinho exibe "Blue Top" com preço "Rs. 500", quantidade "1" e total "Rs. 500"</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+</steps>
+	<requirements>
+		<requirement>
+			<req_spec_title><![CDATA[Requisitos do WebCom]]></req_spec_title>
+			<doc_id><![CDATA[RF03]]></doc_id>
+			<title><![CDATA[Adição de itens ao carrinho de compras]]></title>
+		</requirement>
+	</requirements>
+</testcase>
+
+<testcase internalid="99" name="CT-RF03-02 - Adicionar quatro unidades do mesmo produto">
+	<node_order><![CDATA[2]]></node_order>
+	<externalid><![CDATA[10]]></externalid>
+	<version><![CDATA[1]]></version>
+	<summary><![CDATA[<p>Verificar quantidade e total no carrinho ao adicionar várias unidades. Automatizado em Cypress (cypress/e2e).</p>]]></summary>
+	<preconditions><![CDATA[<p>Carrinho vazio. Usuário na página https://automationexercise.com/product_details/1 (Blue Top).</p>]]></preconditions>
+	<execution_type><![CDATA[2]]></execution_type>
+	<importance><![CDATA[3]]></importance>
+<steps>
+<step>
+	<step_number><![CDATA[1]]></step_number>
+	<actions><![CDATA[<p>Alterar "Quantity" para "4" e clicar em "Add to cart"</p>]]></actions>
+	<expectedresults><![CDATA[<p>Exibe a janela "Added!"</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+
+<step>
+	<step_number><![CDATA[2]]></step_number>
+	<actions><![CDATA[<p>Clicar em "View Cart"</p>]]></actions>
+	<expectedresults><![CDATA[<p>Uma única linha de "Blue Top" com preço "Rs. 500", quantidade "4" e total "Rs. 2000"</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+</steps>
+	<requirements>
+		<requirement>
+			<req_spec_title><![CDATA[Requisitos do WebCom]]></req_spec_title>
+			<doc_id><![CDATA[RF03]]></doc_id>
+			<title><![CDATA[Adição de itens ao carrinho de compras]]></title>
+		</requirement>
+	</requirements>
+</testcase>
+
+<testcase internalid="103" name="CT-RF03-03 - Adicionar dois produtos diferentes">
+	<node_order><![CDATA[3]]></node_order>
+	<externalid><![CDATA[11]]></externalid>
+	<version><![CDATA[1]]></version>
+	<summary><![CDATA[<p>Verificar que produtos diferentes aparecem em linhas separadas com valores corretos.</p>]]></summary>
+	<preconditions><![CDATA[<p>Carrinho vazio. Usuário na página https://automationexercise.com/product_details/1 (Blue Top).</p>]]></preconditions>
+	<execution_type><![CDATA[1]]></execution_type>
+	<importance><![CDATA[3]]></importance>
+<steps>
+<step>
+	<step_number><![CDATA[1]]></step_number>
+	<actions><![CDATA[<p>Com "Quantity" = "1", clicar em "Add to cart" e depois em "Continue Shopping"</p>]]></actions>
+	<expectedresults><![CDATA[<p>A janela fecha e o usuário continua na página do produto</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+
+<step>
+	<step_number><![CDATA[2]]></step_number>
+	<actions><![CDATA[<p>Acessar https://automationexercise.com/product_details/2 (Men Tshirt) e clicar em "Add to cart" com quantidade "1"</p>]]></actions>
+	<expectedresults><![CDATA[<p>Exibe a janela "Added!"</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+
+<step>
+	<step_number><![CDATA[3]]></step_number>
+	<actions><![CDATA[<p>Clicar em "View Cart"</p>]]></actions>
+	<expectedresults><![CDATA[<p>Exibe "Blue Top" (Rs. 500, quantidade 1, total Rs. 500) e "Men Tshirt" (Rs. 400, quantidade 1, total Rs. 400)</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+</steps>
+	<requirements>
+		<requirement>
+			<req_spec_title><![CDATA[Requisitos do WebCom]]></req_spec_title>
+			<doc_id><![CDATA[RF03]]></doc_id>
+			<title><![CDATA[Adição de itens ao carrinho de compras]]></title>
+		</requirement>
+	</requirements>
+</testcase>
+
+<testcase internalid="108" name="CT-RF03-04 - Adicionar quantidade zero">
+	<node_order><![CDATA[4]]></node_order>
+	<externalid><![CDATA[12]]></externalid>
+	<version><![CDATA[1]]></version>
+	<summary><![CDATA[<p>Verificar que o site não aceita quantidade zero (valor limite).</p>]]></summary>
+	<preconditions><![CDATA[<p>Carrinho vazio. Usuário na página https://automationexercise.com/product_details/1 (Blue Top).</p>]]></preconditions>
+	<execution_type><![CDATA[1]]></execution_type>
+	<importance><![CDATA[2]]></importance>
+<steps>
+<step>
+	<step_number><![CDATA[1]]></step_number>
+	<actions><![CDATA[<p>Alterar "Quantity" para "0" e clicar em "Add to cart"</p>]]></actions>
+	<expectedresults><![CDATA[<p>O sistema não confirma a inclusão do produto</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+
+<step>
+	<step_number><![CDATA[2]]></step_number>
+	<actions><![CDATA[<p>Acessar https://automationexercise.com/view_cart</p>]]></actions>
+	<expectedresults><![CDATA[<p>O carrinho continua vazio</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+</steps>
+	<requirements>
+		<requirement>
+			<req_spec_title><![CDATA[Requisitos do WebCom]]></req_spec_title>
+			<doc_id><![CDATA[RF03]]></doc_id>
+			<title><![CDATA[Adição de itens ao carrinho de compras]]></title>
+		</requirement>
+	</requirements>
+</testcase>
+</testsuite><testsuite name="RF04 - Finalização da compra" >
+<node_order><![CDATA[4]]></node_order>
+<details><![CDATA[<p>Casos de teste do requisito RF04 - Finalização da compra.</p>]]> 
+</details>
+<testcase internalid="113" name="CT-RF04-01 - Compra concluída com sucesso">
+	<node_order><![CDATA[1]]></node_order>
+	<externalid><![CDATA[13]]></externalid>
+	<version><![CDATA[1]]></version>
+	<summary><![CDATA[<p>Verificar o fluxo completo de compra até a confirmação. Automatizado em Cypress (cypress/e2e).</p>]]></summary>
+	<preconditions><![CDATA[<p>Conta "ana.qa0812@example.com" com senha "Senha@123", nome "Ana Costa", endereço "100 Main Street, Toronto, Ontario, M5V 2T6, Canada" e telefone "4165550100". Carrinho de compras vazio. Usuário autenticado como "ana.qa0812@example.com" e com 1 unidade de "Blue Top" adicionada pela página "/product_details/1".</p>]]></preconditions>
+	<execution_type><![CDATA[2]]></execution_type>
+	<importance><![CDATA[3]]></importance>
+<steps>
+<step>
+	<step_number><![CDATA[1]]></step_number>
+	<actions><![CDATA[<p>Acessar "/view_cart" e clicar em "Proceed To Checkout"</p>]]></actions>
+	<expectedresults><![CDATA[<p>Abre a página de checkout</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+
+<step>
+	<step_number><![CDATA[2]]></step_number>
+	<actions><![CDATA[<p>Clicar em "Place Order"</p>]]></actions>
+	<expectedresults><![CDATA[<p>Abre a página de pagamento</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+
+<step>
+	<step_number><![CDATA[3]]></step_number>
+	<actions><![CDATA[<p>Preencher "Name on Card" = "Ana Costa", "Card Number" = "4111111111111111", "CVC" = "123", mês "12" e ano "2030" e clicar em "Pay and Confirm Order"</p>]]></actions>
+	<expectedresults><![CDATA[<p>Exibe "Order Placed!" e "Congratulations! Your order has been confirmed!"</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+</steps>
+	<requirements>
+		<requirement>
+			<req_spec_title><![CDATA[Requisitos do WebCom]]></req_spec_title>
+			<doc_id><![CDATA[RF04]]></doc_id>
+			<title><![CDATA[Finalização da compra]]></title>
+		</requirement>
+	</requirements>
+</testcase>
+
+<testcase internalid="118" name="CT-RF04-02 - Finalização sem estar autenticado">
+	<node_order><![CDATA[2]]></node_order>
+	<externalid><![CDATA[14]]></externalid>
+	<version><![CDATA[1]]></version>
+	<summary><![CDATA[<p>Verificar que um visitante não autenticado não chega ao pagamento.</p>]]></summary>
+	<preconditions><![CDATA[<p>Visitante não autenticado, com 1 unidade de "Blue Top" adicionada pela página "/product_details/1".</p>]]></preconditions>
+	<execution_type><![CDATA[1]]></execution_type>
+	<importance><![CDATA[3]]></importance>
+<steps>
+<step>
+	<step_number><![CDATA[1]]></step_number>
+	<actions><![CDATA[<p>Acessar "/view_cart" e clicar em "Proceed To Checkout"</p>]]></actions>
+	<expectedresults><![CDATA[<p>Exibe uma janela com a opção "Register / Login" e não exibe o formulário de pagamento</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+</steps>
+	<requirements>
+		<requirement>
+			<req_spec_title><![CDATA[Requisitos do WebCom]]></req_spec_title>
+			<doc_id><![CDATA[RF04]]></doc_id>
+			<title><![CDATA[Finalização da compra]]></title>
+		</requirement>
+	</requirements>
+</testcase>
+
+<testcase internalid="121" name="CT-RF04-03 - Conferência do endereço de entrega e do pedido">
+	<node_order><![CDATA[3]]></node_order>
+	<externalid><![CDATA[15]]></externalid>
+	<version><![CDATA[1]]></version>
+	<summary><![CDATA[<p>Verificar que o checkout mostra o endereço de entrega da conta e o resumo correto do pedido. Automatizado em Cypress (cypress/e2e).</p>]]></summary>
+	<preconditions><![CDATA[<p>Conta "ana.qa0812@example.com" com senha "Senha@123", nome "Ana Costa", endereço "100 Main Street, Toronto, Ontario, M5V 2T6, Canada" e telefone "4165550100". Carrinho de compras vazio. Usuário autenticado como "ana.qa0812@example.com" e com 2 unidades de "Blue Top" adicionadas pela página "/product_details/1".</p>]]></preconditions>
+	<execution_type><![CDATA[2]]></execution_type>
+	<importance><![CDATA[3]]></importance>
+<steps>
+<step>
+	<step_number><![CDATA[1]]></step_number>
+	<actions><![CDATA[<p>Acessar "/view_cart" e clicar em "Proceed To Checkout"</p>]]></actions>
+	<expectedresults><![CDATA[<p>Abre a página de checkout</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+
+<step>
+	<step_number><![CDATA[2]]></step_number>
+	<actions><![CDATA[<p>Conferir a área de endereço de entrega</p>]]></actions>
+	<expectedresults><![CDATA[<p>Exibe "Ana Costa", "100 Main Street", "Toronto", "Ontario", "M5V 2T6", "Canada" e "4165550100"</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+
+<step>
+	<step_number><![CDATA[3]]></step_number>
+	<actions><![CDATA[<p>Conferir o resumo do pedido</p>]]></actions>
+	<expectedresults><![CDATA[<p>Exibe "Blue Top", quantidade "2" e total "Rs. 1000"</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+</steps>
+	<requirements>
+		<requirement>
+			<req_spec_title><![CDATA[Requisitos do WebCom]]></req_spec_title>
+			<doc_id><![CDATA[RF04]]></doc_id>
+			<title><![CDATA[Finalização da compra]]></title>
+		</requirement>
+	</requirements>
+</testcase>
+
+<testcase internalid="126" name="CT-RF04-04 - Pagamento com campos vazios">
+	<node_order><![CDATA[4]]></node_order>
+	<externalid><![CDATA[16]]></externalid>
+	<version><![CDATA[1]]></version>
+	<summary><![CDATA[<p>Verificar que o pagamento não é concluído sem os dados do cartão.</p>]]></summary>
+	<preconditions><![CDATA[<p>Conta "ana.qa0812@example.com" com senha "Senha@123", nome "Ana Costa", endereço "100 Main Street, Toronto, Ontario, M5V 2T6, Canada" e telefone "4165550100". Carrinho de compras vazio. Usuário autenticado como "ana.qa0812@example.com" e com 1 unidade de "Blue Top" adicionada pela página "/product_details/1".</p>]]></preconditions>
+	<execution_type><![CDATA[1]]></execution_type>
+	<importance><![CDATA[3]]></importance>
+<steps>
+<step>
+	<step_number><![CDATA[1]]></step_number>
+	<actions><![CDATA[<p>Acessar "/view_cart", clicar em "Proceed To Checkout" e depois em "Place Order"</p>]]></actions>
+	<expectedresults><![CDATA[<p>Abre a página de pagamento</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+
+<step>
+	<step_number><![CDATA[2]]></step_number>
+	<actions><![CDATA[<p>Deixar "Name on Card", "Card Number", "CVC", mês e ano vazios e clicar em "Pay and Confirm Order"</p>]]></actions>
+	<expectedresults><![CDATA[<p>O navegador sinaliza campo obrigatório não preenchido e o sistema não exibe "Order Placed!"</p>]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+</steps>
+	<requirements>
+		<requirement>
+			<req_spec_title><![CDATA[Requisitos do WebCom]]></req_spec_title>
+			<doc_id><![CDATA[RF04]]></doc_id>
+			<title><![CDATA[Finalização da compra]]></title>
+		</requirement>
+	</requirements>
+</testcase>
+</testsuite></testsuite>

@@ -7,6 +7,11 @@ class SignupPage {
         this.signupForm = ".signup-form";
         this.titleMrs = "#id_gender2";
         this.password = "[data-qa='password']";
+        this.birthDay = "[data-qa='days']";
+        this.birthMonth = "[data-qa='months']";
+        this.birthYear = "[data-qa='years']";
+        this.newsletter = "#newsletter";
+        this.specialOffers = "#optin";
         this.firstName = "[data-qa='first_name']";
         this.lastName = "[data-qa='last_name']";
         this.address = "[data-qa='address']";
@@ -37,6 +42,21 @@ class SignupPage {
     }
     get Password() {
         return cy.get(this.password);
+    }
+    get BirthDay() {
+        return cy.get(this.birthDay);
+    }
+    get BirthMonth() {
+        return cy.get(this.birthMonth);
+    }
+    get BirthYear() {
+        return cy.get(this.birthYear);
+    }
+    get Newsletter() {
+        return cy.get(this.newsletter);
+    }
+    get SpecialOffers() {
+        return cy.get(this.specialOffers);
     }
     get FirstName() {
         return cy.get(this.firstName);

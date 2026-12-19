@@ -1,19 +1,18 @@
 {
-  "name": "cypress-pos-unipe-v",
+  "name": "testewebcom",
   "version": "1.0.0",
-  "description": "Projeto de Testes - Pos Unipe",
-  "homepage": "https://github.com/faellima/cypress-pos-unipe-V#readme",
+  "description": "Testes do WebCom (automationexercise.com): Cypress E2E e API - Pós Unipê, Teste de Software para Sistemas Web",
+  "homepage": "https://github.com/imLaeL/TesteWebCom#readme",
   "bugs": {
-    "url": "https://github.com/faellima/cypress-pos-unipe-V/issues"
+    "url": "https://github.com/imLaeL/TesteWebCom/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/faellima/cypress-pos-unipe-V.git"
+    "url": "git+https://github.com/imLaeL/TesteWebCom.git"
   },
   "license": "MIT",
-  "author": "Rafael Ramos",
+  "author": "Isaque Lael de Sena Moreira e Antonio Isaac Vasconcelos Dias",
   "type": "commonjs",
-  "main": "index.js",
   "scripts": {
     "test": "cypress run"
   },

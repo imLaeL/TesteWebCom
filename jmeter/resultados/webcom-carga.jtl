@@ -1,0 +1,1001 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1797722810935,932,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53389,127,1,1,https://automationexercise.com/,922,0,206
+1797722812880,388,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48947,219,2,2,https://automationexercise.com/products,382,0,0
+1797722813888,436,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53382,127,2,2,https://automationexercise.com/,428,0,124
+1797722814279,338,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53393,211,2,2,https://automationexercise.com/,329,0,0
+1797722815332,314,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48953,219,2,2,https://automationexercise.com/products,303,0,0
+1797722815627,323,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48949,219,3,3,https://automationexercise.com/products,321,0,0
+1797722816652,310,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53379,211,3,3,https://automationexercise.com/,301,0,0
+1797722816954,336,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53375,211,3,3,https://automationexercise.com/,326,0,0
+1797722816896,853,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53385,127,3,3,https://automationexercise.com/,846,0,124
+1797722817966,354,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48947,219,3,3,https://automationexercise.com/products,345,0,0
+1797722818293,622,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48963,219,4,4,https://automationexercise.com/products,615,0,0
+1797722818752,329,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48953,219,4,4,https://automationexercise.com/products,319,0,0
+1797722819325,301,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53384,211,4,4,https://automationexercise.com/,293,0,0
+1797722819919,331,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53383,211,4,4,https://automationexercise.com/,324,0,0
+1797722819890,429,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53377,127,4,4,https://automationexercise.com/,424,0,115
+1797722820084,344,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53387,211,4,4,https://automationexercise.com/,328,0,0
+1797722820631,309,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48956,219,4,4,https://automationexercise.com/products,298,0,0
+1797722821258,305,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48952,219,4,4,https://automationexercise.com/products,300,0,0
+1797722821324,365,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48953,219,4,4,https://automationexercise.com/products,355,0,0
+1797722821436,455,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48947,219,5,5,https://automationexercise.com/products,445,0,0
+1797722821943,348,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53380,211,5,5,https://automationexercise.com/,340,0,0
+1797722822570,356,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53382,211,5,5,https://automationexercise.com/,350,0,0
+1797722822694,338,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53375,211,5,5,https://automationexercise.com/,320,0,0
+1797722822894,368,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53381,211,5,5,https://automationexercise.com/,358,0,0
+1797722822892,465,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53395,127,5,5,https://automationexercise.com/,451,0,130
+1797722823296,313,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48950,219,5,5,https://automationexercise.com/products,307,0,0
+1797722823930,306,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48952,219,5,5,https://automationexercise.com/products,299,0,0
+1797722824040,310,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48958,219,5,5,https://automationexercise.com/products,300,0,0
+1797722824270,376,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48955,219,5,5,https://automationexercise.com/products,368,0,0
+1797722824360,312,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48944,219,5,5,https://automationexercise.com/products,298,0,0
+1797722824612,336,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53385,211,6,6,https://automationexercise.com/,327,0,0
+1797722825241,308,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53388,211,6,6,https://automationexercise.com/,297,0,0
+1797722825357,320,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53383,211,6,6,https://automationexercise.com/,310,0,0
+1797722825652,318,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53376,211,6,6,https://automationexercise.com/,307,0,0
+1797722825674,317,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53383,211,6,6,https://automationexercise.com/,301,0,0
+1797722825950,317,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48951,219,6,6,https://automationexercise.com/products,309,0,0
+1797722825890,847,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53381,127,6,6,https://automationexercise.com/,838,0,121
+1797722826557,299,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48960,219,6,6,https://automationexercise.com/products,288,0,0
+1797722826684,299,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48944,219,6,6,https://automationexercise.com/products,288,0,0
+1797722826973,323,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48948,219,6,6,https://automationexercise.com/products,316,0,0
+1797722826994,313,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48946,219,6,6,https://automationexercise.com/products,299,0,0
+1797722827271,303,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53380,211,6,6,https://automationexercise.com/,293,0,0
+1797722827739,331,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48951,219,7,7,https://automationexercise.com/products,319,0,0
+1797722827864,318,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53389,211,7,7,https://automationexercise.com/,307,0,0
+1797722827987,307,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53379,211,7,7,https://automationexercise.com/,299,0,0
+1797722828310,316,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53392,211,7,7,https://automationexercise.com/,300,0,0
+1797722828300,331,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53385,211,7,7,https://automationexercise.com/,324,0,0
+1797722828582,324,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48951,219,7,7,https://automationexercise.com/products,315,0,0
+1797722828897,431,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53381,127,7,7,https://automationexercise.com/,420,0,116
+1797722829077,324,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53397,211,7,7,https://automationexercise.com/,314,0,0
+1797722829190,317,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48949,219,7,7,https://automationexercise.com/products,304,0,0
+1797722829301,333,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48954,219,7,7,https://automationexercise.com/products,305,0,0
+1797722829633,325,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48949,219,7,7,https://automationexercise.com/products,312,0,0
+1797722829634,328,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48948,219,7,7,https://automationexercise.com/products,322,0,0
+1797722829911,304,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53382,211,7,7,https://automationexercise.com/,298,0,0
+1797722830335,309,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48953,219,7,7,https://automationexercise.com/products,297,0,0
+1797722830408,330,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48959,219,7,7,https://automationexercise.com/products,320,0,0
+1797722830512,311,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53381,211,7,7,https://automationexercise.com/,301,0,0
+1797722830636,314,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53384,211,8,8,https://automationexercise.com/,303,0,0
+1797722830961,325,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53392,211,8,8,https://automationexercise.com/,310,0,0
+1797722830962,342,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53375,211,8,8,https://automationexercise.com/,334,0,0
+1797722831219,311,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48960,219,8,8,https://automationexercise.com/products,306,0,0
+1797722831649,314,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53377,211,8,8,https://automationexercise.com/,304,0,0
+1797722831741,332,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53380,211,8,8,https://automationexercise.com/,322,0,0
+1797722831824,311,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48958,219,8,8,https://automationexercise.com/products,301,0,0
+1797722831953,313,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48960,219,8,8,https://automationexercise.com/products,304,0,0
+1797722831886,437,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53393,127,8,8,https://automationexercise.com/,426,0,117
+1797722832293,304,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48950,219,8,8,https://automationexercise.com/products,293,0,0
+1797722832309,319,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48945,219,8,8,https://automationexercise.com/products,310,0,0
+1797722832537,370,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53386,211,8,8,https://automationexercise.com/,360,0,0
+1797722832967,365,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48948,219,8,8,https://automationexercise.com/products,350,0,0
+1797722833078,332,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48949,219,8,8,https://automationexercise.com/products,325,0,0
+1797722833138,312,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53380,211,8,8,https://automationexercise.com/,305,0,0
+1797722833276,307,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53388,211,8,8,https://automationexercise.com/,298,0,0
+1797722833326,317,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48956,219,8,8,https://automationexercise.com/products,305,0,0
+1797722833601,326,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53388,211,9,9,https://automationexercise.com/,310,0,0
+1797722833631,386,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53374,211,9,9,https://automationexercise.com/,377,0,0
+1797722833910,316,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48956,219,9,9,https://automationexercise.com/products,308,0,0
+1797722834340,307,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53376,211,9,9,https://automationexercise.com/,300,0,0
+1797722834418,341,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53381,211,9,9,https://automationexercise.com/,331,0,0
+1797722834455,313,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48950,219,9,9,https://automationexercise.com/products,304,0,0
+1797722834591,331,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48958,219,9,9,https://automationexercise.com/products,323,0,0
+1797722834648,320,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53373,211,9,9,https://automationexercise.com/,306,0,0
+1797722834939,461,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48953,219,9,9,https://automationexercise.com/products,450,0,0
+1797722835021,394,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48955,219,9,9,https://automationexercise.com/products,382,0,0
+1797722835230,310,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53374,211,9,9,https://automationexercise.com/,301,0,0
+1797722834893,839,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53387,127,9,9,https://automationexercise.com/,830,0,118
+1797722835652,310,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48955,219,9,9,https://automationexercise.com/products,306,0,0
+1797722835761,330,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48955,219,9,9,https://automationexercise.com/products,322,0,0
+1797722835771,324,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53382,211,9,9,https://automationexercise.com/,312,0,0
+1797722835928,298,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53376,211,9,9,https://automationexercise.com/,289,0,0
+1797722835973,321,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48949,219,9,9,https://automationexercise.com/products,311,0,0
+1797722836409,332,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53377,211,9,9,https://automationexercise.com/,318,0,0
+1797722836419,322,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53378,211,9,9,https://automationexercise.com/,310,0,0
+1797722836545,299,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48954,219,9,9,https://automationexercise.com/products,292,0,0
+1797722836735,326,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48949,219,10,10,https://automationexercise.com/products,315,0,0
+1797722837099,301,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48946,219,10,10,https://automationexercise.com/products,295,0,0
+1797722837095,313,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53382,211,10,10,https://automationexercise.com/,306,0,0
+1797722836968,497,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53386,211,10,10,https://automationexercise.com/,488,0,0
+1797722837234,313,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48947,219,10,10,https://automationexercise.com/products,304,0,0
+1797722837301,399,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53382,211,10,10,https://automationexercise.com/,389,0,0
+1797722837746,306,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48950,219,10,10,https://automationexercise.com/products,295,0,0
+1797722837745,317,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48950,219,10,10,https://automationexercise.com/products,309,0,0
+1797722837848,308,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53377,211,10,10,https://automationexercise.com/,299,0,0
+1797722837894,426,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53380,127,10,10,https://automationexercise.com/,417,0,111
+1797722838064,314,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53377,211,10,10,https://automationexercise.com/,303,0,0
+1797722838404,305,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53376,211,10,10,https://automationexercise.com/,295,0,0
+1797722838411,304,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48958,219,10,10,https://automationexercise.com/products,294,0,0
+1797722838468,314,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48948,219,10,10,https://automationexercise.com/products,307,0,0
+1797722838550,306,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53374,211,10,10,https://automationexercise.com/,296,0,0
+1797722838703,310,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48956,219,10,10,https://automationexercise.com/products,302,0,0
+1797722839054,324,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53381,211,10,10,https://automationexercise.com/,313,0,0
+1797722839071,330,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53384,211,10,10,https://automationexercise.com/,322,0,0
+1797722839160,334,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48955,219,10,10,https://automationexercise.com/products,320,0,0
+1797722839324,375,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48953,219,10,10,https://automationexercise.com/products,364,0,0
+1797722839716,307,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48946,219,10,10,https://automationexercise.com/products,298,0,0
+1797722839380,647,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48947,219,10,10,https://automationexercise.com/products,637,0,0
+1797722839717,313,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53385,211,10,10,https://automationexercise.com/,302,0,0
+1797722839784,300,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53386,211,10,10,https://automationexercise.com/,288,0,0
+1797722839860,299,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48952,219,10,10,https://automationexercise.com/products,292,0,0
+1797722840017,314,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53380,211,10,10,https://automationexercise.com/,307,0,0
+1797722840387,419,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48961,219,10,10,https://automationexercise.com/products,403,0,0
+1797722840404,410,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48950,219,10,10,https://automationexercise.com/products,402,0,0
+1797722840498,339,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53386,211,10,10,https://automationexercise.com/,329,0,0
+1797722840705,309,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53378,211,10,10,https://automationexercise.com/,295,0,0
+1797722841026,303,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53376,211,10,10,https://automationexercise.com/,293,0,0
+1797722841032,304,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48954,219,10,10,https://automationexercise.com/products,297,0,0
+1797722841029,309,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53380,211,10,10,https://automationexercise.com/,302,0,0
+1797722841090,313,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48949,219,10,10,https://automationexercise.com/products,304,0,0
+1797722841166,302,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53378,211,10,10,https://automationexercise.com/,294,0,0
+1797722841334,311,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48948,219,10,10,https://automationexercise.com/products,306,0,0
+1797722841814,406,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53384,211,10,10,https://automationexercise.com/,392,0,0
+1797722841816,416,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53378,211,10,10,https://automationexercise.com/,405,0,0
+1797722841843,472,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48950,219,10,10,https://automationexercise.com/products,466,0,0
+1797722842021,576,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48951,219,10,10,https://automationexercise.com/products,567,0,0
+1797722842337,361,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48948,219,10,10,https://automationexercise.com/products,352,0,0
+1797722842340,377,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48949,219,10,10,https://automationexercise.com/products,369,0,0
+1797722842407,310,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53392,211,10,10,https://automationexercise.com/,301,0,0
+1797722842339,385,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53387,211,10,10,https://automationexercise.com/,375,0,0
+1797722842474,360,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48945,219,10,10,https://automationexercise.com/products,353,0,0
+1797722842647,566,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53374,211,10,10,https://automationexercise.com/,557,0,0
+1797722843228,349,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48958,219,10,10,https://automationexercise.com/products,336,0,0
+1797722843235,394,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48956,219,10,10,https://automationexercise.com/products,386,0,0
+1797722843318,496,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53374,211,10,10,https://automationexercise.com/,489,0,0
+1797722843604,597,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53386,211,10,10,https://automationexercise.com/,585,0,0
+1797722843727,481,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48948,219,10,10,https://automationexercise.com/products,474,0,0
+1797722843722,570,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48962,219,10,10,https://automationexercise.com/products,560,0,0
+1797722843722,571,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53380,211,10,10,https://automationexercise.com/,566,0,0
+1797722843705,597,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53384,211,10,10,https://automationexercise.com/,584,0,0
+1797722843838,484,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53376,211,10,10,https://automationexercise.com/,474,0,0
+1797722844218,296,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48946,219,10,10,https://automationexercise.com/products,288,0,0
+1797722844584,311,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53378,211,10,10,https://automationexercise.com/,298,0,0
+1797722844631,317,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53382,211,10,10,https://automationexercise.com/,307,0,0
+1797722844818,395,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48960,219,10,10,https://automationexercise.com/products,386,0,0
+1797722845204,324,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48960,219,10,10,https://automationexercise.com/products,309,0,0
+1797722845209,325,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53380,211,10,10,https://automationexercise.com/,319,0,0
+1797722845308,314,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48962,219,10,10,https://automationexercise.com/products,302,0,0
+1797722845298,328,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48951,219,10,10,https://automationexercise.com/products,324,0,0
+1797722845297,329,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53376,211,10,10,https://automationexercise.com/,325,0,0
+1797722845329,380,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48953,219,10,10,https://automationexercise.com/products,372,0,0
+1797722845516,319,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53387,211,10,10,https://automationexercise.com/,308,0,0
+1797722845902,320,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48944,219,10,10,https://automationexercise.com/products,310,0,0
+1797722845951,446,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48956,219,10,10,https://automationexercise.com/products,438,0,0
+1797722846216,313,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53378,211,10,10,https://automationexercise.com/,303,0,0
+1797722846536,305,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48958,219,10,10,https://automationexercise.com/products,299,0,0
+1797722846531,326,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53378,211,10,10,https://automationexercise.com/,316,0,0
+1797722846625,320,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53385,211,10,10,https://automationexercise.com/,310,0,0
+1797722846626,328,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53376,211,10,10,https://automationexercise.com/,319,0,0
+1797722846711,394,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53379,211,10,10,https://automationexercise.com/,383,0,0
+1797722846626,479,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48955,219,10,10,https://automationexercise.com/products,472,0,0
+1797722846836,397,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48959,219,10,10,https://automationexercise.com/products,388,0,0
+1797722847224,480,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53386,211,10,10,https://automationexercise.com/,467,0,0
+1797722847403,516,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53375,211,10,10,https://automationexercise.com/,508,0,0
+1797722847534,456,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48952,219,10,10,https://automationexercise.com/products,449,0,0
+1797722847949,548,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48948,219,10,10,https://automationexercise.com/products,541,0,0
+1797722847860,637,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48950,219,10,10,https://automationexercise.com/products,629,0,0
+1797722847957,569,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48958,219,10,10,https://automationexercise.com/products,560,0,0
+1797722847846,680,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53374,211,10,10,https://automationexercise.com/,671,0,0
+1797722848109,587,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48950,219,10,10,https://automationexercise.com/products,582,0,0
+1797722848109,589,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53376,211,10,10,https://automationexercise.com/,582,0,0
+1797722848241,577,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53381,211,10,10,https://automationexercise.com/,569,0,0
+1797722848708,518,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48957,219,10,10,https://automationexercise.com/products,504,0,0
+1797722848924,382,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48961,219,10,10,https://automationexercise.com/products,374,0,0
+1797722848993,319,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53382,211,10,10,https://automationexercise.com/,313,0,0
+1797722849503,313,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53386,211,10,10,https://automationexercise.com/,300,0,0
+1797722849502,321,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53374,211,10,10,https://automationexercise.com/,312,0,0
+1797722849534,308,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48958,219,10,10,https://automationexercise.com/products,297,0,0
+1797722849534,356,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53387,211,10,10,https://automationexercise.com/,345,0,0
+1797722849700,322,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53382,211,10,10,https://automationexercise.com/,321,0,0
+1797722849705,317,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48952,219,10,10,https://automationexercise.com/products,316,0,0
+1797722849821,297,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48948,219,10,10,https://automationexercise.com/products,291,0,0
+1797722850230,309,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53378,211,10,10,https://automationexercise.com/,299,0,0
+1797722850312,305,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53374,211,10,10,https://automationexercise.com/,295,0,0
+1797722850314,322,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48946,219,10,10,https://automationexercise.com/products,310,0,0
+1797722850828,663,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48958,219,10,10,https://automationexercise.com/products,657,0,0
+1797722850820,681,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48958,219,10,10,https://automationexercise.com/products,674,0,0
+1797722850846,848,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53386,211,10,10,https://automationexercise.com/,837,0,0
+1797722850896,804,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48946,219,10,10,https://automationexercise.com/products,798,0,0
+1797722851025,676,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53377,211,10,10,https://automationexercise.com/,666,0,0
+1797722851025,682,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48948,219,10,10,https://automationexercise.com/products,675,0,0
+1797722851122,586,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53378,211,10,10,https://automationexercise.com/,578,0,0
+1797722851547,312,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48954,219,10,10,https://automationexercise.com/products,298,0,0
+1797722851625,315,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48950,219,10,10,https://automationexercise.com/products,308,0,0
+1797722851644,306,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53374,211,10,10,https://automationexercise.com/,297,0,0
+1797722852496,522,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53374,211,10,10,https://automationexercise.com/,513,0,0
+1797722852506,704,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53386,211,10,10,https://automationexercise.com/,695,0,0
+1797722852710,584,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48956,219,10,10,https://automationexercise.com/products,574,0,0
+1797722852705,597,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48952,219,10,10,https://automationexercise.com/products,584,0,0
+1797722852709,593,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53383,211,10,10,https://automationexercise.com/,581,0,0
+1797722852701,608,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48950,219,10,10,https://automationexercise.com/products,601,0,0
+1797722852866,543,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53380,211,10,10,https://automationexercise.com/,531,0,0
+1797722852705,799,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53375,211,10,10,https://automationexercise.com/,798,0,0
+1797722852947,557,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53376,211,10,10,https://automationexercise.com/,556,0,0
+1797722852956,850,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48956,219,10,10,https://automationexercise.com/products,844,0,0
+1797722854025,371,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48964,219,10,10,https://automationexercise.com/products,361,0,0
+1797722854217,392,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48956,219,10,10,https://automationexercise.com/products,386,0,0
+1797722854301,398,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53372,211,10,10,https://automationexercise.com/,388,0,0
+1797722854304,405,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48960,219,10,10,https://automationexercise.com/products,395,0,0
+1797722854313,491,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53382,211,10,10,https://automationexercise.com/,481,0,0
+1797722854306,502,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53376,211,10,10,https://automationexercise.com/,495,0,0
+1797722854412,414,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48960,219,10,10,https://automationexercise.com/products,404,0,0
+1797722854508,386,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48954,219,10,10,https://automationexercise.com/products,379,0,0
+1797722854511,402,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48959,219,10,10,https://automationexercise.com/products,395,0,0
+1797722854808,425,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53384,211,10,10,https://automationexercise.com/,414,0,0
+1797722855398,303,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53388,211,10,10,https://automationexercise.com/,293,0,0
+1797722855702,553,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48956,219,10,10,https://automationexercise.com/products,552,0,0
+1797722855613,642,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53385,211,10,10,https://automationexercise.com/,641,0,0
+1797722855806,594,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48944,219,10,10,https://automationexercise.com/products,586,0,0
+1797722855712,693,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53388,211,10,10,https://automationexercise.com/,682,0,0
+1797722855828,577,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53388,211,10,10,https://automationexercise.com/,562,0,0
+1797722855811,597,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48950,219,10,10,https://automationexercise.com/products,589,0,0
+1797722855898,602,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53372,211,10,10,https://automationexercise.com/,594,0,0
+1797722855918,600,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53386,211,10,10,https://automationexercise.com/,589,0,0
+1797722856239,369,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48956,219,10,10,https://automationexercise.com/products,361,0,0
+1797722856706,487,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48948,219,10,10,https://automationexercise.com/products,486,0,0
+1797722857259,303,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48952,219,10,10,https://automationexercise.com/products,295,0,0
+1797722857262,306,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53380,211,10,10,https://automationexercise.com/,297,0,0
+1797722857407,427,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48956,219,10,10,https://automationexercise.com/products,415,0,0
+1797722857407,502,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48952,219,10,10,https://automationexercise.com/products,494,0,0
+1797722857410,591,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53380,211,10,10,https://automationexercise.com/,579,0,0
+1797722857405,596,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53397,211,10,10,https://automationexercise.com/,583,0,0
+1797722857506,643,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48948,219,10,10,https://automationexercise.com/products,635,0,0
+1797722857615,706,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53382,211,10,10,https://automationexercise.com/,696,0,0
+1797722857525,800,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48954,219,10,10,https://automationexercise.com/products,796,0,0
+1797722858195,326,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53382,211,10,10,https://automationexercise.com/,314,0,0
+1797722858569,739,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53388,211,10,10,https://automationexercise.com/,729,0,0
+1797722858570,745,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48946,219,10,10,https://automationexercise.com/products,737,0,0
+1797722858912,588,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53392,211,10,10,https://automationexercise.com/,578,0,0
+1797722858838,673,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53386,211,10,10,https://automationexercise.com/,662,0,0
+1797722859004,598,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48951,219,10,10,https://automationexercise.com/products,589,0,0
+1797722859004,598,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48953,219,10,10,https://automationexercise.com/products,590,0,0
+1797722859323,523,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48956,219,10,10,https://automationexercise.com/products,516,0,0
+1797722859155,749,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53374,211,10,10,https://automationexercise.com/,741,0,0
+1797722859328,674,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53383,211,10,10,https://automationexercise.com/,667,0,0
+1797722859525,693,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48946,219,10,10,https://automationexercise.com/products,684,0,0
+1797722860313,380,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48951,219,10,10,https://automationexercise.com/products,371,0,0
+1797722860319,403,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53377,211,10,10,https://automationexercise.com/,394,0,0
+1797722860505,499,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48948,219,10,10,https://automationexercise.com/products,493,0,0
+1797722860514,492,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48953,219,10,10,https://automationexercise.com/products,484,0,0
+1797722860607,504,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53374,211,10,10,https://automationexercise.com/,495,0,0
+1797722860607,595,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53380,211,10,10,https://automationexercise.com/,587,0,0
+1797722860849,552,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53382,211,10,10,https://automationexercise.com/,544,0,0
+1797722860910,689,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48950,219,10,10,https://automationexercise.com/products,683,0,0
+1797722861004,594,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48957,219,10,10,https://automationexercise.com/products,587,0,0
+1797722861225,772,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53384,211,10,10,https://automationexercise.com/,760,0,0
+1797722861697,512,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53374,211,10,10,https://automationexercise.com/,505,0,0
+1797722861725,489,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48948,219,10,10,https://automationexercise.com/products,483,0,0
+1797722862010,308,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53380,211,10,10,https://automationexercise.com/,298,0,0
+1797722862010,315,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53374,211,10,10,https://automationexercise.com/,305,0,0
+1797722862119,307,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48948,219,10,10,https://automationexercise.com/products,299,0,0
+1797722862204,294,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48958,219,10,10,https://automationexercise.com/products,286,0,0
+1797722862405,298,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48958,219,10,10,https://automationexercise.com/products,289,0,0
+1797722862602,315,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53376,211,10,10,https://automationexercise.com/,308,0,0
+1797722862602,398,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53383,211,10,10,https://automationexercise.com/,391,0,0
+1797722863000,297,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48948,219,10,10,https://automationexercise.com/products,290,0,0
+1797722863221,305,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53384,211,10,10,https://automationexercise.com/,294,0,0
+1797722863213,318,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48957,219,10,10,https://automationexercise.com/products,309,0,0
+1797722863327,481,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48953,219,10,10,https://automationexercise.com/products,470,0,0
+1797722863502,403,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53382,211,10,10,https://automationexercise.com/,394,0,0
+1797722863433,473,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53376,211,10,10,https://automationexercise.com/,463,0,0
+1797722863322,604,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48960,219,10,10,https://automationexercise.com/products,595,0,0
+1797722863710,311,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53378,211,10,10,https://automationexercise.com/,303,0,0
+1797722863921,374,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48950,219,10,10,https://automationexercise.com/products,366,0,0
+1797722864002,317,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48960,219,10,10,https://automationexercise.com/products,305,0,0
+1797722864300,304,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53384,211,10,10,https://automationexercise.com/,297,0,0
+1797722864534,302,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53388,211,10,10,https://automationexercise.com/,293,0,0
+1797722864534,364,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48964,219,10,10,https://automationexercise.com/products,354,0,0
+1797722864814,312,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53378,211,10,10,https://automationexercise.com/,301,0,0
+1797722864908,306,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48950,219,10,10,https://automationexercise.com/products,299,0,0
+1797722864908,309,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48958,219,10,10,https://automationexercise.com/products,299,0,0
+1797722864930,311,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53382,211,10,10,https://automationexercise.com/,301,0,0
+1797722865025,301,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48948,219,10,10,https://automationexercise.com/products,295,0,0
+1797722865297,314,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53382,211,10,10,https://automationexercise.com/,305,0,0
+1797722865320,317,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53380,211,10,10,https://automationexercise.com/,313,0,0
+1797722865606,299,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48946,219,10,10,https://automationexercise.com/products,290,0,0
+1797722865839,301,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48952,219,10,10,https://automationexercise.com/products,292,0,0
+1797722865901,307,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53392,211,10,10,https://automationexercise.com/,301,0,0
+1797722866129,306,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48950,219,10,10,https://automationexercise.com/products,295,0,0
+1797722866218,304,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53374,211,10,10,https://automationexercise.com/,296,0,0
+1797722866219,377,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53380,211,10,10,https://automationexercise.com/,368,0,0
+1797722866244,352,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48950,219,10,10,https://automationexercise.com/products,343,0,0
+1797722866333,302,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53392,211,10,10,https://automationexercise.com/,289,0,0
+1797722866639,466,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48952,219,10,10,https://automationexercise.com/products,457,0,0
+1797722866614,503,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48948,219,10,10,https://automationexercise.com/products,494,0,0
+1797722866910,314,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53378,211,10,10,https://automationexercise.com/,304,0,0
+1797722867144,309,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53389,211,10,10,https://automationexercise.com/,300,0,0
+1797722867212,315,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48958,219,10,10,https://automationexercise.com/products,307,0,0
+1797722867441,317,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53380,211,10,10,https://automationexercise.com/,304,0,0
+1797722867525,383,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48958,219,10,10,https://automationexercise.com/products,377,0,0
+1797722867599,441,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53380,211,10,10,https://automationexercise.com/,433,0,0
+1797722867638,592,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48953,219,10,10,https://automationexercise.com/products,586,0,0
+1797722867599,708,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48946,219,10,10,https://automationexercise.com/products,699,0,0
+1797722868108,687,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53371,211,10,10,https://automationexercise.com/,680,0,0
+1797722868119,680,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53394,211,10,10,https://automationexercise.com/,672,0,0
+1797722868226,668,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48958,219,10,10,https://automationexercise.com/products,661,0,0
+1797722868529,383,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53384,211,10,10,https://automationexercise.com/,370,0,0
+1797722868458,462,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48949,219,10,10,https://automationexercise.com/products,454,0,0
+1797722868764,315,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48948,219,10,10,https://automationexercise.com/products,306,0,0
+1797722868910,320,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53384,211,10,10,https://automationexercise.com/,312,0,0
+1797722869047,301,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48956,219,10,10,https://automationexercise.com/products,292,0,0
+1797722869236,359,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53378,211,10,10,https://automationexercise.com/,349,0,0
+1797722869310,309,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53390,211,10,10,https://automationexercise.com/,297,0,0
+1797722869802,308,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48946,219,10,10,https://automationexercise.com/products,300,0,0
+1797722869802,315,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48958,219,10,10,https://automationexercise.com/products,308,0,0
+1797722869917,308,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48962,219,10,10,https://automationexercise.com/products,298,0,0
+1797722869896,393,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53390,211,10,10,https://automationexercise.com/,386,0,0
+1797722869922,374,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53388,211,10,10,https://automationexercise.com/,361,0,0
+1797722870086,319,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53386,211,10,10,https://automationexercise.com/,305,0,0
+1797722870237,296,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48950,219,10,10,https://automationexercise.com/products,289,0,0
+1797722870350,328,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53390,211,10,10,https://automationexercise.com/,316,0,0
+1797722870600,304,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48948,219,10,10,https://automationexercise.com/products,297,0,0
+1797722870621,317,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48960,219,10,10,https://automationexercise.com/products,307,0,0
+1797722871113,493,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53380,211,10,10,https://automationexercise.com/,482,0,0
+1797722871121,491,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53382,211,10,10,https://automationexercise.com/,486,0,0
+1797722871231,565,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53382,211,10,10,https://automationexercise.com/,554,0,0
+1797722871300,498,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48944,219,10,10,https://automationexercise.com/products,491,0,0
+1797722871296,603,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48953,219,10,10,https://automationexercise.com/products,594,0,126
+1797722871411,493,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48958,219,10,10,https://automationexercise.com/products,480,0,0
+1797722871538,380,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53378,211,10,10,https://automationexercise.com/,371,0,0
+1797722871685,297,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48948,219,10,10,https://automationexercise.com/products,288,0,0
+1797722871906,313,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53382,211,10,10,https://automationexercise.com/,307,0,0
+1797722871940,325,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53382,211,10,10,https://automationexercise.com/,312,0,0
+1797722872615,305,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48946,219,10,10,https://automationexercise.com/products,297,0,0
+1797722872611,315,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48954,219,10,10,https://automationexercise.com/products,307,0,0
+1797722872800,303,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48966,219,10,10,https://automationexercise.com/products,297,0,0
+1797722872805,300,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53384,211,10,10,https://automationexercise.com/,292,0,0
+1797722872910,327,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53382,211,10,10,https://automationexercise.com/,318,0,0
+1797722872920,381,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48960,219,10,10,https://automationexercise.com/products,369,0,0
+1797722872989,329,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53388,211,10,10,https://automationexercise.com/,320,0,0
+1797722872903,417,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53379,211,10,10,https://automationexercise.com/,403,0,0
+1797722873221,300,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48958,219,10,10,https://automationexercise.com/products,291,0,0
+1797722873270,311,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48956,219,10,10,https://automationexercise.com/products,305,0,0
+1797722873922,375,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53378,211,10,10,https://automationexercise.com/,366,0,0
+1797722873929,386,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53380,211,10,10,https://automationexercise.com/,378,0,0
+1797722874108,337,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48946,219,10,10,https://automationexercise.com/products,337,0,0
+1797722874107,339,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53386,211,10,10,https://automationexercise.com/,338,0,0
+1797722874242,315,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48952,219,10,10,https://automationexercise.com/products,305,0,0
+1797722874303,311,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53376,211,10,10,https://automationexercise.com/,301,0,0
+1797722874321,305,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48958,219,10,10,https://automationexercise.com/products,297,0,0
+1797722874322,380,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48953,219,10,10,https://automationexercise.com/products,369,0,0
+1797722874583,327,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53384,211,10,10,https://automationexercise.com/,317,0,0
+1797722874524,430,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53387,211,10,10,https://automationexercise.com/,420,0,110
+1797722875304,318,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48948,219,10,10,https://automationexercise.com/products,310,0,0
+1797722875317,321,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48954,219,10,10,https://automationexercise.com/products,312,0,0
+1797722875453,345,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53386,211,10,10,https://automationexercise.com/,336,0,0
+1797722875615,475,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48950,219,10,10,https://automationexercise.com/products,467,0,0
+1797722875628,472,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53376,211,10,10,https://automationexercise.com/,462,0,0
+1797722875703,403,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53382,211,10,10,https://automationexercise.com/,390,0,0
+1797722875563,546,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53388,211,10,10,https://automationexercise.com/,533,0,0
+1797722875453,750,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48956,219,10,10,https://automationexercise.com/products,745,0,0
+1797722875917,312,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48950,219,10,10,https://automationexercise.com/products,303,0,0
+1797722875960,313,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48951,219,10,10,https://automationexercise.com/products,303,0,0
+1797722876625,321,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53378,211,10,10,https://automationexercise.com/,312,0,0
+1797722876643,318,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53378,211,10,10,https://automationexercise.com/,311,0,0
+1797722876804,305,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48952,219,10,10,https://automationexercise.com/products,297,0,0
+1797722877102,305,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48950,219,10,10,https://automationexercise.com/products,297,0,0
+1797722877096,316,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53388,211,10,10,https://automationexercise.com/,306,0,0
+1797722877110,315,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48958,219,10,10,https://automationexercise.com/products,302,0,0
+1797722877108,330,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48951,219,10,10,https://automationexercise.com/products,322,0,0
+1797722877206,304,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53392,211,10,10,https://automationexercise.com/,294,0,0
+1797722877234,311,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53390,211,10,10,https://automationexercise.com/,301,0,0
+1797722877275,422,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53380,211,10,10,https://automationexercise.com/,413,0,0
+1797722877966,299,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48962,219,10,10,https://automationexercise.com/products,291,0,0
+1797722878411,315,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53376,211,10,10,https://automationexercise.com/,308,0,0
+1797722878414,316,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48954,219,10,10,https://automationexercise.com/products,307,0,0
+1797722878116,614,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53388,211,10,10,https://automationexercise.com/,603,0,0
+1797722878429,391,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53376,211,10,10,https://automationexercise.com/,377,0,0
+1797722878440,382,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53379,211,10,10,https://automationexercise.com/,372,0,0
+1797722877949,966,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48947,219,10,10,https://automationexercise.com/products,958,0,109
+1797722878517,398,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48944,219,10,10,https://automationexercise.com/products,390,0,0
+1797722878552,455,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48956,219,10,10,https://automationexercise.com/products,441,0,0
+1797722878701,317,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48964,219,10,10,https://automationexercise.com/products,307,0,0
+1797722879272,441,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53372,211,10,10,https://automationexercise.com/,432,0,0
+1797722879728,302,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48956,219,10,10,https://automationexercise.com/products,294,0,0
+1797722879731,301,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53384,211,10,10,https://automationexercise.com/,292,0,0
+1797722879731,302,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48954,219,10,10,https://automationexercise.com/products,296,0,0
+1797722879825,303,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48952,219,10,10,https://automationexercise.com/products,291,0,0
+1797722879825,338,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48951,219,10,10,https://automationexercise.com/products,329,0,0
+1797722879920,305,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53394,211,10,10,https://automationexercise.com/,296,0,0
+1797722879921,353,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53375,211,10,10,https://automationexercise.com/,342,0,0
+1797722880020,303,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53382,211,10,10,https://automationexercise.com/,295,0,0
+1797722880015,311,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53378,211,10,10,https://automationexercise.com/,302,0,0
+1797722880715,330,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48950,219,10,10,https://automationexercise.com/products,330,0,0
+1797722881037,307,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48946,219,10,10,https://automationexercise.com/products,299,0,0
+1797722881037,307,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53376,211,10,10,https://automationexercise.com/,297,0,0
+1797722881132,316,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53384,211,10,10,https://automationexercise.com/,301,0,0
+1797722881164,327,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53382,211,10,10,https://automationexercise.com/,320,0,0
+1797722881037,460,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53379,211,10,10,https://automationexercise.com/,451,0,113
+1797722881231,300,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48944,219,10,10,https://automationexercise.com/products,294,0,0
+1797722881279,317,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48950,219,10,10,https://automationexercise.com/products,310,0,0
+1797722881325,317,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48950,219,10,10,https://automationexercise.com/products,309,0,0
+1797722881330,328,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48960,219,10,10,https://automationexercise.com/products,317,0,0
+1797722882046,316,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53394,211,10,10,https://automationexercise.com/,315,0,0
+1797722882351,304,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53382,211,10,10,https://automationexercise.com/,294,0,0
+1797722882351,307,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48954,219,10,10,https://automationexercise.com/products,299,0,0
+1797722882451,308,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48966,219,10,10,https://automationexercise.com/products,295,0,0
+1797722882496,323,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48954,219,10,10,https://automationexercise.com/products,315,0,0
+1797722882499,320,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48948,219,10,10,https://automationexercise.com/products,310,0,0
+1797722882536,313,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53384,211,10,10,https://automationexercise.com/,303,0,0
+1797722882600,346,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53377,211,10,10,https://automationexercise.com/,335,0,0
+1797722882643,314,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53384,211,10,10,https://automationexercise.com/,305,0,0
+1797722882664,307,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53384,211,10,10,https://automationexercise.com/,297,0,0
+1797722883369,318,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48956,219,10,10,https://automationexercise.com/products,308,0,0
+1797722883660,308,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48964,219,10,10,https://automationexercise.com/products,298,0,0
+1797722883662,316,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53390,211,10,10,https://automationexercise.com/,304,0,0
+1797722883821,335,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53376,211,10,10,https://automationexercise.com/,334,0,0
+1797722883853,341,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48950,219,10,10,https://automationexercise.com/products,326,0,0
+1797722883825,369,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53374,211,10,10,https://automationexercise.com/,354,0,0
+1797722883764,448,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53376,211,10,10,https://automationexercise.com/,439,0,109
+1797722883959,304,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48946,219,10,10,https://automationexercise.com/products,297,0,0
+1797722883973,329,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48948,219,10,10,https://automationexercise.com/products,320,0,0
+1797722883952,351,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48957,219,10,10,https://automationexercise.com/products,344,0,0
+1797722884689,308,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53382,211,10,10,https://automationexercise.com/,307,0,0
+1797722884986,339,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48956,219,10,10,https://automationexercise.com/products,331,0,0
+1797722884975,361,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53382,211,10,10,https://automationexercise.com/,350,0,0
+1797722885159,313,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48958,219,10,10,https://automationexercise.com/products,304,0,0
+1797722885217,298,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48950,219,10,10,https://automationexercise.com/products,288,0,0
+1797722885199,411,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48953,219,10,10,https://automationexercise.com/products,403,0,0
+1797722885200,420,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53386,211,10,10,https://automationexercise.com/,410,0,0
+1797722885266,444,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53384,211,10,10,https://automationexercise.com/,436,0,0
+1797722885308,584,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53386,211,10,10,https://automationexercise.com/,575,0,0
+1797722885308,586,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53385,211,10,10,https://automationexercise.com/,575,0,0
+1797722886000,324,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48959,219,10,10,https://automationexercise.com/products,316,0,0
+1797722886329,302,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53386,211,10,10,https://automationexercise.com/,292,0,0
+1797722886342,305,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48950,219,10,10,https://automationexercise.com/products,297,0,0
+1797722886476,320,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53375,211,10,10,https://automationexercise.com/,311,0,0
+1797722886519,314,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53380,211,10,10,https://automationexercise.com/,304,0,0
+1797722886623,300,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48960,219,10,10,https://automationexercise.com/products,291,0,0
+1797722886614,356,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53378,211,10,10,https://automationexercise.com/,347,0,0
+1797722886713,310,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48946,219,10,10,https://automationexercise.com/products,303,0,0
+1797722886901,348,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48953,219,10,10,https://automationexercise.com/products,339,0,0
+1797722886900,428,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48947,219,10,10,https://automationexercise.com/products,420,0,119
+1797722887326,312,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53384,211,10,10,https://automationexercise.com/,305,0,0
+1797722887632,299,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48948,219,10,10,https://automationexercise.com/products,293,0,0
+1797722887649,310,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53376,211,10,10,https://automationexercise.com/,301,0,0
+1797722887803,322,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48949,219,10,10,https://automationexercise.com/products,314,0,0
+1797722887839,305,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48946,219,10,10,https://automationexercise.com/products,294,0,0
+1797722887926,298,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53378,211,10,10,https://automationexercise.com/,292,0,0
+1797722887974,341,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48953,219,10,10,https://automationexercise.com/products,332,0,0
+1797722888030,310,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53397,211,10,10,https://automationexercise.com/,300,0,0
+1797722888252,323,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53374,211,10,10,https://automationexercise.com/,314,0,0
+1797722888332,327,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53377,211,10,10,https://automationexercise.com/,315,0,0
+1797722888641,312,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48964,219,10,10,https://automationexercise.com/products,303,0,0
+1797722888937,312,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53380,211,10,10,https://automationexercise.com/,305,0,0
+1797722888962,439,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48952,219,10,10,https://automationexercise.com/products,429,0,115
+1797722889130,316,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53378,211,10,10,https://automationexercise.com/,306,0,0
+1797722889149,316,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53384,211,10,10,https://automationexercise.com/,305,0,0
+1797722889230,305,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48958,219,10,10,https://automationexercise.com/products,296,0,0
+1797722889346,295,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48954,219,10,10,https://automationexercise.com/products,289,0,0
+1797722889318,355,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53375,211,10,10,https://automationexercise.com/,348,0,0
+1797722889583,345,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48951,219,10,10,https://automationexercise.com/products,339,0,0
+1797722889664,327,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48945,219,10,10,https://automationexercise.com/products,318,0,0
+1797722889958,342,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53382,211,10,10,https://automationexercise.com/,333,0,0
+1797722890255,314,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48952,219,10,10,https://automationexercise.com/products,305,0,0
+1797722890407,306,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53386,211,10,10,https://automationexercise.com/,293,0,0
+1797722890447,318,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48948,219,10,10,https://automationexercise.com/products,310,0,0
+1797722890467,306,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48954,219,10,10,https://automationexercise.com/products,299,0,0
+1797722890538,321,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53376,211,10,10,https://automationexercise.com/,312,0,0
+1797722890643,306,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53376,211,10,10,https://automationexercise.com/,299,0,0
+1797722890678,332,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48958,219,10,10,https://automationexercise.com/products,323,0,0
+1797722890935,352,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53384,211,10,10,https://automationexercise.com/,345,0,0
+1797722890995,323,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53375,211,10,10,https://automationexercise.com/,312,0,0
+1797722891305,311,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48956,219,10,10,https://automationexercise.com/products,304,0,0
+1797722891576,314,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53384,211,10,10,https://automationexercise.com/,306,0,0
+1797722891720,308,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48966,219,10,10,https://automationexercise.com/products,297,0,0
+1797722891780,310,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53378,211,10,10,https://automationexercise.com/,301,0,0
+1797722891772,326,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53378,211,10,10,https://automationexercise.com/,318,0,0
+1797722891862,305,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48950,219,10,10,https://automationexercise.com/products,297,0,0
+1797722891952,316,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48960,219,10,10,https://automationexercise.com/products,307,0,0
+1797722892015,337,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53382,211,10,10,https://automationexercise.com/,328,0,0
+1797722892290,337,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48944,219,10,10,https://automationexercise.com/products,332,0,0
+1797722892324,318,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48962,219,10,10,https://automationexercise.com/products,309,0,0
+1797722892618,325,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53378,211,10,10,https://automationexercise.com/,316,0,0
+1797722892897,300,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48950,219,10,10,https://automationexercise.com/products,291,0,0
+1797722893032,318,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53380,211,10,10,https://automationexercise.com/,308,0,0
+1797722893096,303,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48954,219,10,10,https://automationexercise.com/products,296,0,0
+1797722893100,333,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48952,219,10,10,https://automationexercise.com/products,325,0,0
+1797722893273,302,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53386,211,10,10,https://automationexercise.com/,291,0,0
+1797722893174,435,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53384,211,10,10,https://automationexercise.com/,429,0,111
+1797722893357,344,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48955,219,10,10,https://automationexercise.com/products,336,0,0
+1797722893645,321,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53375,211,10,10,https://automationexercise.com/,314,0,0
+1797722893632,357,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53389,211,10,10,https://automationexercise.com/,350,0,0
+1797722893951,325,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48958,219,10,10,https://automationexercise.com/products,316,0,0
+1797722894201,316,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53388,211,10,10,https://automationexercise.com/,308,0,0
+1797722894358,327,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48954,219,10,10,https://automationexercise.com/products,320,0,0
+1797722894406,313,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53382,211,10,10,https://automationexercise.com/,303,0,0
+1797722894440,359,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53377,211,10,10,https://automationexercise.com/,349,0,0
+1797722894581,304,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48942,219,10,10,https://automationexercise.com/products,296,0,0
+1797722894613,320,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48950,219,10,10,https://automationexercise.com/products,309,0,0
+1797722894708,352,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53387,211,10,10,https://automationexercise.com/,342,0,0
+1797722894970,343,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48947,219,10,10,https://automationexercise.com/products,332,0,0
+1797722894992,335,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48952,219,10,10,https://automationexercise.com/products,328,0,0
+1797722895281,422,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53392,211,10,10,https://automationexercise.com/,415,0,112
+1797722895522,303,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48954,219,10,10,https://automationexercise.com/products,295,0,0
+1797722895723,296,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48950,219,10,10,https://automationexercise.com/products,288,0,0
+1797722895689,330,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53381,211,10,10,https://automationexercise.com/,320,0,0
+1797722895806,314,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48954,219,10,10,https://automationexercise.com/products,309,0,0
+1797722895892,307,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53382,211,10,10,https://automationexercise.com/,301,0,0
+1797722895940,314,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53392,211,10,10,https://automationexercise.com/,304,0,0
+1797722896063,318,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48958,219,10,10,https://automationexercise.com/products,309,0,0
+1797722896320,314,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53386,211,10,10,https://automationexercise.com/,305,0,0
+1797722896330,335,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53376,211,10,10,https://automationexercise.com/,324,0,0
+1797722896709,315,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48965,219,10,10,https://automationexercise.com/products,301,0,0
+1797722896832,307,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53386,211,10,10,https://automationexercise.com/,297,0,0
+1797722897022,310,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48958,219,10,10,https://automationexercise.com/products,300,0,0
+1797722897021,387,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53378,211,10,10,https://automationexercise.com/,380,0,0
+1797722897127,327,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53374,211,10,10,https://automationexercise.com/,317,0,0
+1797722897203,307,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48944,219,10,10,https://automationexercise.com/products,301,0,0
+1797722897260,324,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48954,219,10,10,https://automationexercise.com/products,315,0,0
+1797722897386,344,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53377,211,10,10,https://automationexercise.com/,335,0,0
+1797722897640,309,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48946,219,10,10,https://automationexercise.com/products,301,0,0
+1797722897672,324,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48944,219,10,10,https://automationexercise.com/products,317,0,0
+1797722898031,316,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53378,211,10,10,https://automationexercise.com/,304,0,0
+1797722898336,319,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53379,211,10,10,https://automationexercise.com/,308,0,0
+1797722898145,518,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48947,219,10,10,https://automationexercise.com/products,507,0,112
+1797722898415,316,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48952,219,10,10,https://automationexercise.com/products,310,0,0
+1797722898460,311,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48946,219,10,10,https://automationexercise.com/products,306,0,0
+1797722898513,308,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53382,211,10,10,https://automationexercise.com/,299,0,0
+1797722898588,317,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53384,211,10,10,https://automationexercise.com/,308,0,0
+1797722898736,351,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48951,219,10,10,https://automationexercise.com/products,343,0,0
+1797722898951,313,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53372,211,10,10,https://automationexercise.com/,304,0,0
+1797722899002,343,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53378,211,10,10,https://automationexercise.com/,334,0,0
+1797722899354,367,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48948,219,10,10,https://automationexercise.com/products,356,0,0
+1797722899661,316,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48950,219,10,10,https://automationexercise.com/products,306,0,0
+1797722899665,324,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53380,211,10,10,https://automationexercise.com/,310,0,0
+1797722899734,318,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53386,211,10,10,https://automationexercise.com/,309,0,0
+1797722899774,314,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53374,211,10,10,https://automationexercise.com/,304,0,0
+1797722899824,313,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48960,219,10,10,https://automationexercise.com/products,304,0,0
+1797722899911,339,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48954,219,10,10,https://automationexercise.com/products,332,0,0
+1797722900094,339,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53376,211,10,10,https://automationexercise.com/,325,0,0
+1797722900266,316,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48947,219,10,10,https://automationexercise.com/products,309,0,0
+1797722900351,329,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48964,219,10,10,https://automationexercise.com/products,320,0,0
+1797722900727,317,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53384,211,10,10,https://automationexercise.com/,312,0,0
+1797722900991,300,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48958,219,10,10,https://automationexercise.com/products,290,0,0
+1797722900982,310,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53390,211,10,10,https://automationexercise.com/,300,0,0
+1797722901054,309,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48950,219,10,10,https://automationexercise.com/products,302,0,0
+1797722901089,308,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48950,219,10,10,https://automationexercise.com/products,298,0,0
+1797722901139,313,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53374,211,10,10,https://automationexercise.com/,303,0,0
+1797722901253,316,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53380,211,10,10,https://automationexercise.com/,307,0,0
+1797722901434,334,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48949,219,10,10,https://automationexercise.com/products,332,0,0
+1797722901588,310,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53372,211,10,10,https://automationexercise.com/,301,0,0
+1797722901686,351,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53391,211,10,10,https://automationexercise.com/,341,0,0
+1797722902050,462,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48948,219,10,10,https://automationexercise.com/products,457,0,0
+1797722902458,542,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48948,219,10,10,https://automationexercise.com/products,533,0,0
+1797722902295,708,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48956,219,10,10,https://automationexercise.com/products,699,0,0
+1797722902296,707,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53375,211,10,10,https://automationexercise.com/,695,0,0
+1797722902574,431,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48952,219,10,10,https://automationexercise.com/products,424,0,0
+1797722902369,636,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53384,211,10,10,https://automationexercise.com/,626,0,0
+1797722902402,604,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53374,211,10,10,https://automationexercise.com/,596,0,0
+1797722902772,326,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53386,211,10,10,https://automationexercise.com/,319,0,0
+1797722902900,307,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48950,219,10,10,https://automationexercise.com/products,302,0,0
+1797722903043,673,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48959,219,10,10,https://automationexercise.com/products,666,0,0
+1797722903519,307,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53376,211,10,10,https://automationexercise.com/,298,0,0
+1797722904007,397,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48954,219,10,10,https://automationexercise.com/products,390,0,0
+1797722904006,398,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53386,211,10,10,https://automationexercise.com/,391,0,0
+1797722904006,499,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53378,211,10,10,https://automationexercise.com/,488,0,0
+1797722904007,507,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48951,219,10,10,https://automationexercise.com/products,500,0,0
+1797722904007,508,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53384,211,10,10,https://automationexercise.com/,500,0,0
+1797722904103,497,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48952,219,10,10,https://automationexercise.com/products,487,0,0
+1797722904209,416,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53378,211,10,10,https://automationexercise.com/,405,0,0
+1797722904007,625,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48952,219,10,10,https://automationexercise.com/products,616,0,0
+1797722904720,331,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53376,211,10,10,https://automationexercise.com/,323,0,0
+1797722904833,311,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48946,219,10,10,https://automationexercise.com/products,303,0,0
+1797722905410,311,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53394,211,10,10,https://automationexercise.com/,301,0,0
+1797722905410,310,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48950,219,10,10,https://automationexercise.com/products,301,0,0
+1797722905512,312,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48948,219,10,10,https://automationexercise.com/products,305,0,0
+1797722905517,323,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53380,211,10,10,https://automationexercise.com/,314,0,0
+1797722905521,335,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48952,219,10,10,https://automationexercise.com/products,327,0,0
+1797722905631,321,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48946,219,10,10,https://automationexercise.com/products,315,0,0
+1797722905635,337,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53374,211,10,10,https://automationexercise.com/,327,0,0
+1797722905605,370,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53373,211,10,10,https://automationexercise.com/,355,0,0
+1797722906057,350,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48967,219,10,10,https://automationexercise.com/products,341,0,0
+1797722906150,315,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53378,211,10,10,https://automationexercise.com/,306,0,0
+1797722906723,380,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53374,211,10,10,https://automationexercise.com/,372,0,0
+1797722906724,416,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48950,219,10,10,https://automationexercise.com/products,408,0,0
+1797722906826,334,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53382,211,10,10,https://automationexercise.com/,324,0,0
+1797722906860,359,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53390,211,10,10,https://automationexercise.com/,348,0,0
+1797722906845,392,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48951,219,10,10,https://automationexercise.com/products,385,0,0
+1797722906973,348,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48954,219,10,10,https://automationexercise.com/products,339,0,0
+1797722906956,378,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53378,211,10,10,https://automationexercise.com/,369,0,0
+1797722906979,420,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48948,219,10,10,https://automationexercise.com/products,412,0,0
+1797722907467,620,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48950,219,10,10,https://automationexercise.com/products,620,0,0
+1797722907411,719,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53382,211,10,10,https://automationexercise.com/,709,0,0
+1797722908105,800,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48958,219,10,10,https://automationexercise.com/products,800,0,0
+1797722908145,850,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53374,211,10,10,https://automationexercise.com/,839,0,0
+1797722908222,777,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48954,219,10,10,https://automationexercise.com/products,768,0,0
+1797722908164,838,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48950,219,10,10,https://automationexercise.com/products,831,0,0
+1797722908243,767,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53387,211,10,10,https://automationexercise.com/,756,0,0
+1797722908323,692,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53385,211,10,10,https://automationexercise.com/,687,0,0
+1797722908338,766,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48954,219,10,10,https://automationexercise.com/products,758,0,0
+1797722908405,705,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53386,211,10,10,https://automationexercise.com/,697,0,0
+1797722909090,312,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53392,211,10,10,https://automationexercise.com/,303,0,0
+1797722909137,335,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48945,219,10,10,https://automationexercise.com/products,326,0,0
+1797722909908,317,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53376,211,10,10,https://automationexercise.com/,308,0,0
+1797722909997,316,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48960,219,10,10,https://automationexercise.com/products,306,0,0
+1797722910004,326,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53380,211,10,10,https://automationexercise.com/,315,0,0
+1797722910013,386,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48956,219,10,10,https://automationexercise.com/products,376,0,0
+1797722910002,397,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53388,211,10,10,https://automationexercise.com/,385,0,0
+1797722910019,390,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48948,219,10,10,https://automationexercise.com/products,381,0,0
+1797722910108,324,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53376,211,10,10,https://automationexercise.com/,316,0,0
+1797722910115,375,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48950,219,10,10,https://automationexercise.com/products,369,0,0
+1797722910405,304,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48950,219,10,10,https://automationexercise.com/products,296,0,0
+1797722910479,354,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53377,211,10,10,https://automationexercise.com/,345,0,0
+1797722911231,302,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48950,219,10,10,https://automationexercise.com/products,295,0,0
+1797722911337,315,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48950,219,10,10,https://automationexercise.com/products,306,0,0
+1797722911319,337,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53388,211,10,10,https://automationexercise.com/,325,0,0
+1797722911405,309,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48954,219,10,10,https://automationexercise.com/products,303,0,0
+1797722911406,315,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53386,211,10,10,https://automationexercise.com/,306,0,0
+1797722911413,336,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53380,211,10,10,https://automationexercise.com/,328,0,0
+1797722911439,360,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48950,219,10,10,https://automationexercise.com/products,352,0,0
+1797722911497,337,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53392,211,10,10,https://automationexercise.com/,327,0,0
+1797722911713,326,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53375,211,10,10,https://automationexercise.com/,317,0,0
+1797722911836,428,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48960,219,10,10,https://automationexercise.com/products,420,0,0
+1797722912536,384,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53388,211,10,10,https://automationexercise.com/,375,0,0
+1797722912659,344,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48944,219,10,10,https://automationexercise.com/products,332,0,0
+1797722912658,348,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53384,211,10,10,https://automationexercise.com/,339,0,0
+1797722912727,308,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48952,219,10,10,https://automationexercise.com/products,301,0,0
+1797722912718,317,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53388,211,10,10,https://automationexercise.com/,307,0,0
+1797722912754,453,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48947,219,10,10,https://automationexercise.com/products,441,0,0
+1797722912841,388,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48953,219,10,10,https://automationexercise.com/products,380,0,0
+1797722912806,424,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53382,211,10,10,https://automationexercise.com/,415,0,0
+1797722913046,319,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48958,219,10,10,https://automationexercise.com/products,312,0,0
+1797722913271,342,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53378,211,10,10,https://automationexercise.com/,332,0,0
+1797722913926,319,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48952,219,10,10,https://automationexercise.com/products,313,0,0
+1797722914010,313,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53384,211,10,10,https://automationexercise.com/,305,0,0
+1797722914010,330,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48955,219,10,10,https://automationexercise.com/products,322,0,0
+1797722914040,356,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48958,219,10,10,https://automationexercise.com/products,348,0,0
+1797722914042,375,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53386,211,10,10,https://automationexercise.com/,364,0,0
+1797722914211,330,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53374,211,10,10,https://automationexercise.com/,319,0,0
+1797722914233,333,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48963,219,10,10,https://automationexercise.com/products,323,0,0
+1797722914232,334,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53380,211,10,10,https://automationexercise.com/,326,0,0
+1797722914372,306,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53382,211,10,10,https://automationexercise.com/,295,0,0
+1797722914617,339,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48948,219,10,10,https://automationexercise.com/products,330,0,0
+1797722915248,312,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53374,211,10,10,https://automationexercise.com/,308,0,0
+1797722915330,302,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48954,219,10,10,https://automationexercise.com/products,296,0,0
+1797722915341,322,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53386,211,10,10,https://automationexercise.com/,312,0,0
+1797722915397,320,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53388,211,10,10,https://automationexercise.com/,308,0,0
+1797722915423,298,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48954,219,10,10,https://automationexercise.com/products,289,0,0
+1797722915569,439,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48946,219,10,10,https://automationexercise.com/products,432,0,0
+1797722915569,443,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53372,211,10,10,https://automationexercise.com/,436,0,0
+1797722915548,481,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48948,219,10,10,https://automationexercise.com/products,472,0,0
+1797722915680,417,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48958,219,10,10,https://automationexercise.com/products,408,0,0
+1797722915959,325,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53384,211,10,10,https://automationexercise.com/,321,0,0
+1797722916563,651,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48948,219,10,10,https://automationexercise.com/products,645,0,0
+1797722916670,758,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48950,219,10,10,https://automationexercise.com/products,751,0,0
+1797722916638,882,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53378,211,10,10,https://automationexercise.com/,873,0,0
+1797722916719,1072,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48953,219,10,10,https://automationexercise.com/products,1064,0,0
+1797722916727,1087,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53381,211,10,10,https://automationexercise.com/,1077,0,0
+1797722917014,1185,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48951,219,10,10,https://automationexercise.com/products,1175,0,0
+1797722917033,1167,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53377,211,10,10,https://automationexercise.com/,1158,0,0
+1797722917013,1212,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53385,211,10,10,https://automationexercise.com/,1204,0,0
+1797722917099,1217,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53385,211,10,10,https://automationexercise.com/,1206,0,0
+1797722917291,1104,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48959,219,10,10,https://automationexercise.com/products,1097,0,0
+1797722918217,692,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53378,211,10,10,https://automationexercise.com/,684,0,0
+1797722918526,610,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48944,219,10,10,https://automationexercise.com/products,601,0,0
+1797722918434,710,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53382,211,10,10,https://automationexercise.com/,699,0,0
+1797722918793,535,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53388,211,10,10,https://automationexercise.com/,527,0,0
+1797722918821,593,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48954,219,10,10,https://automationexercise.com/products,585,0,0
+1797722919321,394,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48942,219,10,10,https://automationexercise.com/products,389,0,0
+1797722919202,520,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53375,211,10,10,https://automationexercise.com/,513,0,0
+1797722919232,570,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48946,219,10,10,https://automationexercise.com/products,563,0,0
+1797722919202,625,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48954,219,10,10,https://automationexercise.com/products,615,0,0
+1797722919402,603,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53376,211,10,10,https://automationexercise.com/,594,0,0
+1797722919911,329,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48952,219,10,10,https://automationexercise.com/products,321,0,0
+1797722920142,476,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53396,211,10,10,https://automationexercise.com/,467,0,0
+1797722920145,553,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48956,219,10,10,https://automationexercise.com/products,546,0,0
+1797722920332,574,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48960,219,10,10,https://automationexercise.com/products,566,0,0
+1797722920421,503,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53388,211,10,10,https://automationexercise.com/,494,0,0
+1797722920724,571,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48958,219,10,10,https://automationexercise.com/products,562,0,0
+1797722920720,580,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53390,211,10,10,https://automationexercise.com/,569,0,0
+1797722920805,893,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53370,211,10,10,https://automationexercise.com/,884,0,0
+1797722920833,883,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53376,211,10,10,https://automationexercise.com/,875,0,0
+1797722921008,997,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48944,219,10,10,https://automationexercise.com/products,989,0,0
+1797722921243,892,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53372,211,10,10,https://automationexercise.com/,885,0,0
+1797722921621,776,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48962,219,10,10,https://automationexercise.com/products,766,0,0
+1797722921703,901,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53380,211,10,10,https://automationexercise.com/,893,0,0
+1797722921926,998,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48946,219,10,10,https://automationexercise.com/products,989,0,0
+1797722921911,1186,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53383,211,10,10,https://automationexercise.com/,1175,0,0
+1797722922307,1001,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48944,219,10,10,https://automationexercise.com/products,995,0,0
+1797722922299,1094,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53382,211,10,10,https://automationexercise.com/,1086,0,0
+1797722922717,1290,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48955,219,10,10,https://automationexercise.com/products,1282,0,0
+1797722922705,1388,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48947,219,10,10,https://automationexercise.com/products,1379,0,0
+1797722923138,1166,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48955,219,10,10,https://automationexercise.com/products,1158,0,0
+1797722923008,1402,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53379,211,10,10,https://automationexercise.com/,1392,0,0
+1797722923401,1295,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53383,211,10,10,https://automationexercise.com/,1288,0,0
+1797722923608,1310,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48949,219,10,10,https://automationexercise.com/products,1304,0,0
+1797722923930,1009,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53378,211,10,10,https://automationexercise.com/,1001,0,0
+1797722924099,897,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48950,219,10,10,https://automationexercise.com/products,888,0,0
+1797722924395,608,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48960,219,10,10,https://automationexercise.com/products,600,0,0
+1797722924311,790,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53380,211,10,10,https://automationexercise.com/,781,0,0
+1797722925011,494,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53380,211,10,10,https://automationexercise.com/,486,0,0
+1797722925095,412,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53372,211,10,10,https://automationexercise.com/,405,0,0
+1797722925311,324,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53382,211,10,10,https://automationexercise.com/,315,0,0
+1797722925415,330,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48950,219,10,10,https://automationexercise.com/products,322,0,0
+1797722925703,303,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48952,219,10,10,https://automationexercise.com/products,299,0,0
+1797722925919,316,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53388,211,10,10,https://automationexercise.com/,305,0,0
+1797722925941,388,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48952,219,10,10,https://automationexercise.com/products,379,0,0
+1797722926004,415,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53392,211,10,10,https://automationexercise.com/,405,0,0
+1797722926002,491,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53374,211,10,10,https://automationexercise.com/,482,0,0
+1797722926104,700,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48948,219,10,10,https://automationexercise.com/products,694,0,0
+1797722926508,701,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48948,219,10,10,https://automationexercise.com/products,695,0,0
+1797722926514,783,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48954,219,10,10,https://automationexercise.com/products,775,0,0
+1797722926641,667,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48950,219,10,10,https://automationexercise.com/products,659,0,0
+1797722926748,949,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53382,211,10,10,https://automationexercise.com/,942,0,0
+1797722927010,885,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53386,211,10,10,https://automationexercise.com/,876,0,0
+1797722927242,769,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48950,219,10,10,https://automationexercise.com/products,759,0,0
+1797722927807,304,GET / (página inicial),503,Service Unavailable,Usuários virtuais 1-9,text,false,Resposta não é a página inicial do WebCom (possível bloqueio do site),1461,211,10,10,https://automationexercise.com/,304,0,0
+1797722927334,1084,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53377,211,10,10,https://automationexercise.com/,1071,0,0
+1797722927426,1099,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48954,219,10,10,https://automationexercise.com/products,1091,0,0
+1797722927500,1099,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48961,219,10,10,https://automationexercise.com/products,1092,0,0
+1797722928902,260,GET /products (lista de produtos),503,Service Unavailable,Usuários virtuais 1-5,text,false,Resposta não é a lista de produtos do WebCom (possível bloqueio do site),1451,219,10,10,https://automationexercise.com/products,260,0,0
+1797722929116,288,GET /products (lista de produtos),503,Service Unavailable,Usuários virtuais 1-9,text,false,Resposta não é a lista de produtos do WebCom (possível bloqueio do site),1451,219,10,10,https://automationexercise.com/products,287,0,0
+1797722928312,1097,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53393,211,10,10,https://automationexercise.com/,1087,0,0
+1797722928301,1108,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53383,211,10,10,https://automationexercise.com/,1101,0,0
+1797722928214,1217,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53379,211,10,10,https://automationexercise.com/,1208,0,0
+1797722928703,1117,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48951,219,10,10,https://automationexercise.com/products,1109,0,0
+1797722929014,1094,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53387,211,10,10,https://automationexercise.com/,1083,0,0
+1797722929532,797,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53380,211,10,10,https://automationexercise.com/,789,0,0
+1797722929420,975,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48948,219,10,10,https://automationexercise.com/products,966,0,0
+1797722929604,800,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53388,211,10,10,https://automationexercise.com/,791,0,0
+1797722930165,395,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53378,211,10,10,https://automationexercise.com/,386,0,0
+1797722930412,515,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48952,219,10,10,https://automationexercise.com/products,509,0,0
+1797722930437,577,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48948,219,10,10,https://automationexercise.com/products,569,0,0
+1797722930407,611,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53384,211,10,10,https://automationexercise.com/,599,0,0
+1797722930414,609,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48958,219,10,10,https://automationexercise.com/products,602,0,0
+1797722930827,356,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53378,211,10,10,https://automationexercise.com/,347,0,0
+1797722931113,325,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48948,219,10,10,https://automationexercise.com/products,321,0,0
+1797722931331,326,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48950,219,10,10,https://automationexercise.com/products,318,0,0
+1797722931405,303,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48958,219,10,10,https://automationexercise.com/products,294,0,0
+1797722931402,315,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53376,211,10,10,https://automationexercise.com/,306,0,0
+1797722931563,302,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48954,219,10,10,https://automationexercise.com/products,296,0,0
+1797722931933,327,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53382,211,10,10,https://automationexercise.com/,320,0,0
+1797722932020,311,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48952,219,10,10,https://automationexercise.com/products,301,0,0
+1797722932025,310,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53384,211,10,10,https://automationexercise.com/,301,0,0
+1797722932021,439,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53386,211,10,10,https://automationexercise.com/,427,0,119
+1797722932187,352,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48954,219,10,10,https://automationexercise.com/products,344,0,0
+1797722932445,309,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53374,211,10,10,https://automationexercise.com/,299,0,0
+1797722932659,335,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53391,211,10,10,https://automationexercise.com/,327,0,0
+1797722932719,305,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48964,219,10,10,https://automationexercise.com/products,295,0,0
+1797722932714,310,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53374,211,10,10,https://automationexercise.com/,300,0,0
+1797722932869,304,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53378,211,10,10,https://automationexercise.com/,293,0,0
+1797722933266,326,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48948,219,10,10,https://automationexercise.com/products,318,0,0
+1797722933338,296,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48946,219,10,10,https://automationexercise.com/products,287,0,0
+1797722933338,309,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53386,211,10,10,https://automationexercise.com/,299,0,0
+1797722933467,301,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48954,219,10,10,https://automationexercise.com/products,290,0,0
+1797722933545,322,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53376,211,10,10,https://automationexercise.com/,314,0,0
+1797722933756,315,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48946,219,10,10,https://automationexercise.com/products,306,0,0
+1797722934026,377,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48954,219,10,10,https://automationexercise.com/products,368,0,0
+1797722934027,384,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53394,211,10,10,https://automationexercise.com/,375,0,0
+1797722933997,509,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48944,219,10,10,https://automationexercise.com/products,500,0,0
+1797722934178,443,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48950,219,10,10,https://automationexercise.com/products,434,0,0
+1797722934598,343,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53381,211,10,10,https://automationexercise.com/,332,0,0
+1797722934650,310,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48950,219,10,10,https://automationexercise.com/products,302,0,0
+1797722934773,319,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53384,211,10,10,https://automationexercise.com/,309,0,0
+1797722934637,490,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53377,211,10,10,https://automationexercise.com/,483,0,110
+1797722934870,324,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48966,219,10,10,https://automationexercise.com/products,315,0,0
+1797722935078,309,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53376,211,10,10,https://automationexercise.com/,298,0,0
+1797722935416,303,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48968,219,10,10,https://automationexercise.com/products,296,0,0
+1797722935406,314,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53382,211,10,10,https://automationexercise.com/,303,0,0
+1797722935512,333,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53379,211,10,10,https://automationexercise.com/,324,0,0
+1797722935626,305,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53384,211,10,10,https://automationexercise.com/,298,0,0
+1797722935945,336,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48950,219,10,10,https://automationexercise.com/products,331,0,0
+1797722935966,331,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53386,211,10,10,https://automationexercise.com/,323,0,0
+1797722936095,306,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48958,219,10,10,https://automationexercise.com/products,296,0,0
+1797722936133,321,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48953,219,10,10,https://automationexercise.com/products,307,0,0
+1797722936196,398,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53372,211,10,10,https://automationexercise.com/,391,0,0
+1797722936391,318,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48960,219,10,10,https://automationexercise.com/products,310,0,0
+1797722936722,310,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48948,219,10,10,https://automationexercise.com/products,302,0,0
+1797722936722,317,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53384,211,10,10,https://automationexercise.com/,305,0,0
+1797722936849,307,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48956,219,10,10,https://automationexercise.com/products,298,0,0
+1797722936933,314,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48948,219,10,10,https://automationexercise.com/products,307,0,0
+1797722937303,300,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48948,219,10,10,https://automationexercise.com/products,293,0,0
+1797722937287,347,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53383,211,10,10,https://automationexercise.com/,338,0,0
+1797722937403,297,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53386,211,10,10,https://automationexercise.com/,288,0,0
+1797722937456,312,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53382,211,10,10,https://automationexercise.com/,301,0,0
+1797722937596,347,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48958,219,10,10,https://automationexercise.com/products,340,0,0
+1797722937712,310,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53382,211,10,10,https://automationexercise.com/,301,0,0
+1797722938034,320,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53372,211,10,10,https://automationexercise.com/,314,0,0
+1797722938043,315,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48962,219,10,10,https://automationexercise.com/products,305,0,0
+1797722938162,318,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53379,211,10,10,https://automationexercise.com/,310,0,0
+1797722938253,325,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53384,211,10,10,https://automationexercise.com/,315,0,0
+1797722938607,304,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53386,211,10,10,https://automationexercise.com/,301,0,0
+1797722938636,324,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48946,219,10,10,https://automationexercise.com/products,317,0,0
+1797722938705,305,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48954,219,10,10,https://automationexercise.com/products,295,0,0
+1797722938774,306,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48948,219,10,10,https://automationexercise.com/products,296,0,0
+1797722939024,486,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48967,219,10,10,https://automationexercise.com/products,475,0,0
+1797722938945,575,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53378,211,10,10,https://automationexercise.com/,566,0,106
+1797722939361,312,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48962,219,10,10,https://automationexercise.com/products,305,0,0
+1797722939362,315,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53378,211,10,10,https://automationexercise.com/,307,0,0
+1797722939486,301,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48956,219,10,10,https://automationexercise.com/products,295,0,0
+1797722939581,300,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48952,219,10,10,https://automationexercise.com/products,290,0,0
+1797722939917,317,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48946,219,10,10,https://automationexercise.com/products,309,0,0
+1797722939964,351,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53376,211,10,10,https://automationexercise.com/,349,0,0
+1797722940018,330,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53384,211,10,10,https://automationexercise.com/,318,0,0
+1797722940085,336,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53375,211,10,10,https://automationexercise.com/,326,0,0
+1797722940526,382,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48944,219,10,10,https://automationexercise.com/products,371,0,0
+1797722940514,410,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53382,211,10,10,https://automationexercise.com/,401,0,0
+1797722940684,334,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48954,219,10,10,https://automationexercise.com/products,324,0,0
+1797722940680,338,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53384,211,10,10,https://automationexercise.com/,331,0,0
+1797722940791,350,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53390,211,10,10,https://automationexercise.com/,343,0,0
+1797722940887,310,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53380,211,10,10,https://automationexercise.com/,301,0,0
+1797722941242,312,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53388,211,10,10,https://automationexercise.com/,303,0,0
+1797722941352,313,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48950,219,10,10,https://automationexercise.com/products,303,0,0
+1797722941427,329,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48949,219,10,10,https://automationexercise.com/products,323,0,0
+1797722941319,866,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48959,219,10,10,https://automationexercise.com/products,857,0,117
+1797722941911,336,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53385,211,10,10,https://automationexercise.com/,328,0,0
+1797722942023,381,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48956,219,10,10,https://automationexercise.com/products,373,0,0
+1797722942023,393,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53389,211,10,10,https://automationexercise.com/,381,0,0
+1797722942147,379,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48964,219,10,10,https://automationexercise.com/products,370,0,0
+1797722942201,333,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48954,219,10,10,https://automationexercise.com/products,328,0,0
+1797722941930,661,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48954,219,10,10,https://automationexercise.com/products,649,0,0
+1797722942559,314,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48954,219,10,10,https://automationexercise.com/products,305,0,0
+1797722942672,311,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53378,211,10,10,https://automationexercise.com/,301,0,0
+1797722942763,324,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53388,211,10,10,https://automationexercise.com/,313,0,0
+1797722943188,334,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53379,211,10,10,https://automationexercise.com/,323,0,0
+1797722943254,312,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48956,219,10,10,https://automationexercise.com/products,301,0,0
+1797722943423,297,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48954,219,10,10,https://automationexercise.com/products,287,0,0
+1797722943409,311,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53376,211,10,10,https://automationexercise.com/,299,0,0
+1797722943538,309,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53382,211,10,10,https://automationexercise.com/,300,0,0
+1797722943529,328,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53382,211,10,10,https://automationexercise.com/,319,0,0
+1797722943598,302,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53392,211,10,10,https://automationexercise.com/,293,0,0
+1797722943874,305,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53384,211,10,10,https://automationexercise.com/,293,0,0
+1797722943989,305,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48952,219,10,10,https://automationexercise.com/products,297,0,0
+1797722944092,406,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48959,219,10,10,https://automationexercise.com/products,397,0,0
+1797722944528,321,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48948,219,10,10,https://automationexercise.com/products,313,0,0
+1797722944571,336,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53385,211,10,10,https://automationexercise.com/,328,0,0
+1797722944726,302,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53386,211,10,10,https://automationexercise.com/,291,0,0
+1797722944726,304,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48950,219,10,10,https://automationexercise.com/products,298,0,0
+1797722944860,308,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48952,219,10,10,https://automationexercise.com/products,301,0,0
+1797722944902,317,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48956,219,10,10,https://automationexercise.com/products,309,0,0
+1797722944849,438,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48960,219,10,10,https://automationexercise.com/products,430,0,112
+1797722945185,302,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48950,219,10,10,https://automationexercise.com/products,294,0,0
+1797722945297,308,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53380,211,10,10,https://automationexercise.com/,300,0,0
+1797722945502,312,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53378,211,10,10,https://automationexercise.com/,302,0,0
+1797722945854,344,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53387,211,10,10,https://automationexercise.com/,333,0,0
+1797722945909,320,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48953,219,10,10,https://automationexercise.com/products,312,0,0
+1797722946036,302,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48954,219,10,10,https://automationexercise.com/products,293,0,0
+1797722946036,331,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53380,211,10,10,https://automationexercise.com/,322,0,0
+1797722946176,325,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53386,211,10,10,https://automationexercise.com/,316,0,0
+1797722946221,309,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53374,211,10,10,https://automationexercise.com/,299,0,0
+1797722946293,311,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53384,211,10,10,https://automationexercise.com/,298,0,0
+1797722946492,309,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53392,211,10,10,https://automationexercise.com/,301,0,0
+1797722946612,301,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48952,219,10,10,https://automationexercise.com/products,294,0,0
+1797722946821,307,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48952,219,10,10,https://automationexercise.com/products,299,0,0
+1797722947205,327,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48953,219,10,10,https://automationexercise.com/products,318,0,0
+1797722947237,309,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53386,211,10,10,https://automationexercise.com/,300,0,0
+1797722947345,307,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53382,211,10,10,https://automationexercise.com/,296,0,0
+1797722947371,309,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48950,219,10,10,https://automationexercise.com/products,299,0,0
+1797722947531,330,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48946,219,10,10,https://automationexercise.com/products,321,0,0
+1797722947507,413,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48948,219,10,10,https://automationexercise.com/products,405,0,108
+1797722947610,311,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48960,219,10,10,https://automationexercise.com/products,301,0,0
+1797722947807,312,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48948,219,10,10,https://automationexercise.com/products,303,0,0
+1797722947915,319,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53382,211,10,10,https://automationexercise.com/,312,0,0
+1797722948130,331,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53379,211,10,10,https://automationexercise.com/,322,0,0
+1797722948553,463,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48948,219,10,10,https://automationexercise.com/products,454,0,0
+1797722948539,477,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53383,211,10,10,https://automationexercise.com/,467,0,0
+1797722948683,522,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53380,211,10,10,https://automationexercise.com/,513,0,0
+1797722948658,551,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48946,219,10,10,https://automationexercise.com/products,544,0,0
+1797722948924,395,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53376,211,10,10,https://automationexercise.com/,382,0,0
+1797722948863,460,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53384,211,10,10,https://automationexercise.com/,449,0,0
+1797722948925,475,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53378,211,10,10,https://automationexercise.com/,465,0,0
+1797722949123,377,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53386,211,10,10,https://automationexercise.com/,367,0,0
+1797722949239,305,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48958,219,10,10,https://automationexercise.com/products,298,0,0
+1797722949466,331,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48954,219,10,10,https://automationexercise.com/products,331,0,0
+1797722950018,337,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48949,219,10,10,https://automationexercise.com/products,329,0,0
+1797722950018,374,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53374,211,10,10,https://automationexercise.com/,366,0,0
+1797722950209,309,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48946,219,10,10,https://automationexercise.com/products,299,0,0
+1797722950211,311,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53382,211,10,10,https://automationexercise.com/,303,0,0
+1797722950326,305,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48944,219,10,10,https://automationexercise.com/products,296,0,0
+1797722950403,299,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48954,219,10,10,https://automationexercise.com/products,291,0,0
+1797722950326,403,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48946,219,10,10,https://automationexercise.com/products,398,0,111
+1797722950507,305,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48952,219,10,10,https://automationexercise.com/products,298,0,0
+1797722950552,298,GET / (página inicial),200,OK,Usuários virtuais 1-1,text,true,,53382,211,10,10,https://automationexercise.com/,286,0,0
+1797722950802,317,GET / (página inicial),200,OK,Usuários virtuais 1-2,text,true,,53388,211,10,10,https://automationexercise.com/,309,0,0
+1797722951362,319,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53378,211,10,10,https://automationexercise.com/,310,0,0
+1797722951397,318,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48952,219,10,10,https://automationexercise.com/products,311,0,0
+1797722951528,297,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48948,219,10,10,https://automationexercise.com/products,290,0,0
+1797722951524,318,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53372,211,10,10,https://automationexercise.com/,309,0,0
+1797722951633,320,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53373,211,10,10,https://automationexercise.com/,311,0,0
+1797722951704,317,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53389,211,10,10,https://automationexercise.com/,307,0,0
+1797722951733,310,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53384,211,10,10,https://automationexercise.com/,298,0,0
+1797722951819,305,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53380,211,10,10,https://automationexercise.com/,294,0,0
+1797722951852,292,GET /products (lista de produtos),200,OK,Usuários virtuais 1-1,text,true,,48954,219,10,10,https://automationexercise.com/products,286,0,0
+1797722952121,319,GET /products (lista de produtos),200,OK,Usuários virtuais 1-2,text,true,,48948,219,9,9,https://automationexercise.com/products,311,0,0
+1797722952683,333,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48956,219,8,8,https://automationexercise.com/products,324,0,0
+1797722952718,325,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53379,211,8,8,https://automationexercise.com/,315,0,0
+1797722952828,307,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53386,211,8,8,https://automationexercise.com/,299,0,0
+1797722952843,310,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48960,219,8,8,https://automationexercise.com/products,300,0,0
+1797722952958,301,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48964,219,8,8,https://automationexercise.com/products,294,0,0
+1797722953023,324,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48954,219,8,8,https://automationexercise.com/products,314,0,0
+1797722953047,363,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48960,219,8,8,https://automationexercise.com/products,354,0,0
+1797722953126,404,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48950,219,8,8,https://automationexercise.com/products,394,0,0
+1797722954022,333,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53376,211,8,8,https://automationexercise.com/,323,0,0
+1797722954047,319,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48954,219,8,8,https://automationexercise.com/products,305,0,0
+1797722954142,299,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48948,219,8,8,https://automationexercise.com/products,291,0,0
+1797722954262,315,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53384,211,8,8,https://automationexercise.com/,307,0,0
+1797722954158,441,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53377,211,8,8,https://automationexercise.com/,431,0,111
+1797722954349,303,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53386,211,8,8,https://automationexercise.com/,291,0,0
+1797722954412,306,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53394,211,8,8,https://automationexercise.com/,296,0,0
+1797722954534,304,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53382,211,8,8,https://automationexercise.com/,297,0,0
+1797722955373,312,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53380,211,8,8,https://automationexercise.com/,300,0,0
+1797722955362,324,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48955,219,8,8,https://automationexercise.com/products,316,0,0
+1797722955449,305,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53390,211,8,8,https://automationexercise.com/,294,0,0
+1797722955583,317,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48952,219,8,8,https://automationexercise.com/products,308,0,0
+1797722955604,310,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48952,219,8,8,https://automationexercise.com/products,298,0,0
+1797722955654,308,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48951,219,8,8,https://automationexercise.com/products,302,0,0
+1797722955725,293,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48948,219,8,8,https://automationexercise.com/products,285,0,0
+1797722955845,429,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48954,219,8,8,https://automationexercise.com/products,422,0,113
+1797722956691,313,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48950,219,8,8,https://automationexercise.com/products,306,0,0
+1797722956692,328,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53382,211,8,8,https://automationexercise.com/,318,0,0
+1797722956756,303,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48956,219,8,8,https://automationexercise.com/products,294,0,0
+1797722956902,320,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53396,211,8,8,https://automationexercise.com/,310,0,0
+1797722956965,298,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53380,211,8,8,https://automationexercise.com/,290,0,0
+1797722957020,300,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53376,211,8,8,https://automationexercise.com/,291,0,0
+1797722956917,629,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53386,211,8,8,https://automationexercise.com/,617,0,0
+1797722957279,305,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53382,211,8,8,https://automationexercise.com/,293,0,0
+1797722958023,317,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48950,219,8,8,https://automationexercise.com/products,310,0,0
+1797722958007,348,GET / (página inicial),200,OK,Usuários virtuais 1-3,text,true,,53376,211,8,8,https://automationexercise.com/,339,0,0
+1797722958062,342,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53382,211,8,8,https://automationexercise.com/,333,0,0
+1797722958229,321,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48952,219,8,8,https://automationexercise.com/products,315,0,0
+1797722958270,305,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48963,219,8,8,https://automationexercise.com/products,301,0,0
+1797722958323,305,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48950,219,8,8,https://automationexercise.com/products,299,0,0
+1797722958548,349,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48960,219,8,8,https://automationexercise.com/products,348,0,0
+1797722958588,309,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48948,219,8,8,https://automationexercise.com/products,309,0,0
+1797722959362,323,GET /products (lista de produtos),200,OK,Usuários virtuais 1-3,text,true,,48956,219,8,8,https://automationexercise.com/products,313,0,0
+1797722959344,345,GET / (página inicial),200,OK,Usuários virtuais 1-4,text,true,,53383,211,7,7,https://automationexercise.com/,336,0,0
+1797722959555,315,GET / (página inicial),200,OK,Usuários virtuais 1-5,text,true,,53390,211,7,7,https://automationexercise.com/,305,0,0
+1797722959579,313,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53397,211,7,7,https://automationexercise.com/,305,0,0
+1797722959635,365,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53378,211,7,7,https://automationexercise.com/,359,0,0
+1797722959901,315,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53374,211,7,7,https://automationexercise.com/,307,0,0
+1797722959904,316,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53388,211,7,7,https://automationexercise.com/,304,0,0
+1797722959406,863,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48965,219,7,7,https://automationexercise.com/products,857,0,109
+1797722960696,309,GET /products (lista de produtos),200,OK,Usuários virtuais 1-4,text,true,,48948,219,7,7,https://automationexercise.com/products,302,0,0
+1797722960874,346,GET /products (lista de produtos),200,OK,Usuários virtuais 1-5,text,true,,48956,219,6,6,https://automationexercise.com/products,337,0,0
+1797722960898,341,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48950,219,5,5,https://automationexercise.com/products,334,0,0
+1797722961002,495,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48950,219,5,5,https://automationexercise.com/products,489,0,0
+1797722961223,672,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48944,219,5,5,https://automationexercise.com/products,666,0,0
+1797722961272,725,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53378,211,5,5,https://automationexercise.com/,713,0,0
+1797722961218,916,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48956,219,5,5,https://automationexercise.com/products,908,0,0
+1797722962240,316,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53382,211,5,5,https://automationexercise.com/,305,0,0
+1797722962500,318,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53390,211,5,5,https://automationexercise.com/,313,0,0
+1797722962898,313,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53380,211,5,5,https://automationexercise.com/,305,0,0
+1797722963003,315,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48948,219,5,5,https://automationexercise.com/products,306,0,0
+1797722963137,348,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53382,211,5,5,https://automationexercise.com/,339,0,0
+1797722963561,449,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48950,219,5,5,https://automationexercise.com/products,443,0,0
+1797722963825,354,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48950,219,5,5,https://automationexercise.com/products,354,0,0
+1797722964218,405,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48948,219,5,5,https://automationexercise.com/products,400,0,0
+1797722964323,324,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53388,211,5,5,https://automationexercise.com/,314,0,0
+1797722964491,303,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48958,219,5,5,https://automationexercise.com/products,294,0,0
+1797722965014,381,GET / (página inicial),200,OK,Usuários virtuais 1-6,text,true,,53378,211,5,5,https://automationexercise.com/,373,0,0
+1797722965186,316,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53384,211,5,5,https://automationexercise.com/,305,0,0
+1797722965653,377,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48953,219,5,5,https://automationexercise.com/products,368,0,0
+1797722965629,403,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53385,211,5,5,https://automationexercise.com/,394,0,0
+1797722965799,327,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53390,211,5,5,https://automationexercise.com/,318,0,0
+1797722966508,416,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48960,219,5,5,https://automationexercise.com/products,407,0,0
+1797722966402,593,GET /products (lista de produtos),200,OK,Usuários virtuais 1-6,text,true,,48958,219,5,5,https://automationexercise.com/products,585,0,0
+1797722967035,323,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48959,219,4,4,https://automationexercise.com/products,315,0,0
+1797722967034,342,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53389,211,4,4,https://automationexercise.com/,332,0,0
+1797722967128,319,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48958,219,4,4,https://automationexercise.com/products,309,0,0
+1797722967928,311,GET / (página inicial),200,OK,Usuários virtuais 1-7,text,true,,53384,211,4,4,https://automationexercise.com/,302,0,0
+1797722968364,337,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53378,211,4,4,https://automationexercise.com/,327,0,0
+1797722968382,329,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48948,219,4,4,https://automationexercise.com/products,321,0,0
+1797722968453,322,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53376,211,4,4,https://automationexercise.com/,313,0,0
+1797722969246,318,GET /products (lista de produtos),200,OK,Usuários virtuais 1-7,text,true,,48958,219,4,4,https://automationexercise.com/products,309,0,0
+1797722969704,321,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48960,219,3,3,https://automationexercise.com/products,311,0,0
+1797722969718,328,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53382,211,3,3,https://automationexercise.com/,321,0,0
+1797722969777,340,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48962,219,3,3,https://automationexercise.com/products,337,0,0
+1797722971034,344,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53374,211,3,3,https://automationexercise.com/,335,0,0
+1797722971052,341,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48960,219,3,3,https://automationexercise.com/products,331,0,0
+1797722971120,305,GET / (página inicial),200,OK,Usuários virtuais 1-8,text,true,,53378,211,3,3,https://automationexercise.com/,297,0,0
+1797722972385,420,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48950,219,3,3,https://automationexercise.com/products,419,0,0
+1797722972399,414,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53380,211,3,3,https://automationexercise.com/,406,0,0
+1797722972431,482,GET /products (lista de produtos),200,OK,Usuários virtuais 1-8,text,true,,48952,219,3,3,https://automationexercise.com/products,475,0,0
+1797722973811,317,GET / (página inicial),200,OK,Usuários virtuais 1-9,text,true,,53378,211,2,2,https://automationexercise.com/,307,0,0
+1797722973820,384,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48959,219,2,2,https://automationexercise.com/products,376,0,0
+1797722975134,340,GET /products (lista de produtos),200,OK,Usuários virtuais 1-9,text,true,,48956,219,2,2,https://automationexercise.com/products,332,0,0
+1797722975207,330,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53378,211,1,1,https://automationexercise.com/,320,0,0
+1797722976541,669,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48946,219,1,1,https://automationexercise.com/products,669,0,0
+1797722978217,692,GET / (página inicial),200,OK,Usuários virtuais 1-10,text,true,,53380,211,1,1,https://automationexercise.com/,682,0,0
+1797722979915,889,GET /products (lista de produtos),200,OK,Usuários virtuais 1-10,text,true,,48948,219,1,1,https://automationexercise.com/products,881,0,0

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<requirements>
+	<requirement>
+		<docid><![CDATA[RF01]]></docid>
+		<title><![CDATA[Registro de usuário]]></title>
+		<node_order><![CDATA[0]]></node_order>
+		<description><![CDATA[
+<p>O site deve permitir que um usuário crie uma conta fornecendo nome, endereço de e-mail e senha.</p>
+]]></description>
+		<status><![CDATA[V]]></status>
+		<type><![CDATA[2]]></type>
+		<expected_coverage><![CDATA[4]]></expected_coverage>
+		
+	</requirement>
+	<requirement>
+		<docid><![CDATA[RF02]]></docid>
+		<title><![CDATA[Pesquisa e visualização de produtos]]></title>
+		<node_order><![CDATA[1]]></node_order>
+		<description><![CDATA[
+<p>O site deve ter uma barra de pesquisa onde o usuário pode buscar por produtos. Os resultados da pesquisa devem ser exibidos corretamente, com informações como nome, preço e descrição. O usuário deve poder visualizar os detalhes de um produto selecionado.</p>
+]]></description>
+		<status><![CDATA[V]]></status>
+		<type><![CDATA[2]]></type>
+		<expected_coverage><![CDATA[4]]></expected_coverage>
+		
+	</requirement>
+	<requirement>
+		<docid><![CDATA[RF03]]></docid>
+		<title><![CDATA[Adição de itens ao carrinho de compras]]></title>
+		<node_order><![CDATA[2]]></node_order>
+		<description><![CDATA[
+<p>O usuário deve poder adicionar itens ao carrinho de compras a partir da página de detalhes do produto. Os itens adicionados devem ser exibidos corretamente no carrinho de compras.</p>
+]]></description>
+		<status><![CDATA[V]]></status>
+		<type><![CDATA[2]]></type>
+		<expected_coverage><![CDATA[4]]></expected_coverage>
+		
+	</requirement>
+	<requirement>
+		<docid><![CDATA[RF04]]></docid>
+		<title><![CDATA[Finalização da compra]]></title>
+		<node_order><![CDATA[3]]></node_order>
+		<description><![CDATA[
+<p>O usuário deve poder prosseguir para a finalização da compra a partir do carrinho de compras. O site deve solicitar informações de pagamento e endereço de entrega. Após a finalização da compra, o usuário deve receber uma confirmação de compra.</p>
+]]></description>
+		<status><![CDATA[V]]></status>
+		<type><![CDATA[2]]></type>
+		<expected_coverage><![CDATA[4]]></expected_coverage>
+		
+	</requirement>
+</requirements>

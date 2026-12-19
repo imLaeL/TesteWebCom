@@ -1,2 +1,4 @@
 node_modules
 .DS_Store
+testlink/testlink-1.9.0/
+jmeter/**/*.log
