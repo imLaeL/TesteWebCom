@@ -1,0 +1,12 @@
+{
+  "name": "Maria Silva",
+  "password": "Senha@123",
+  "firstName": "Maria",
+  "lastName": "Silva",
+  "address": "100 Main Street",
+  "country": "Canada",
+  "state": "Ontario",
+  "city": "Toronto",
+  "zipcode": "M5V 2T6",
+  "mobileNumber": "4165550100"
+}
