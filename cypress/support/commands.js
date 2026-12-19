@@ -1,37 +1,42 @@
-// ***********************************************
-// This example commands.js shows you how to
-// create various custom commands and overwrite
-// existing commands.
-//
-// For more comprehensive examples of custom
-// commands please read more here:
-// https://on.cypress.io/custom-commands
-// ***********************************************
-//
-//
-// -- This is a parent command --
-// Cypress.Commands.add('login', (email, password) => { ... })
-//
-//
-// -- This is a child command --
-// Cypress.Commands.add('drag', { prevSubject: 'element'}, (subject, options) => { ... })
-//
-//
-// -- This is a dual command --
-// Cypress.Commands.add('dismiss', { prevSubject: 'optional'}, (subject, options) => { ... })
-//
-//
-// -- This will overwrite an existing command --
-// Cypress.Commands.overwrite('visit', (originalFn, url, options) => { ... })
-import ticketsPage from "../pages/Tickets/TicketsPage";
+// Builds a unique e-mail per run so account tests can be repeated.
+Cypress.Commands.add("uniqueEmail", (prefix) => {
+    return cy.wrap(`${prefix}.${Date.now()}@example.com`);
+});
 
-Cypress.Commands.add("fillMandatoryFieldsSubmit", () => {
-    cy.fixture("user.json").then((user) => {
-        ticketsPage.FirstName.type(user.name);
-        ticketsPage.LastName.type(user.lastName);
-        ticketsPage.Email.type(user.email);
+// Creates an account through the public API (used as test precondition).
+Cypress.Commands.add("createUserApi", (user, email) => {
+    cy.request({
+        method: "POST",
+        url: "/api/createAccount",
+        form: true,
+        body: {
+            name: user.name,
+            email: email,
+            password: user.password,
+            title: "Mrs",
+            birth_date: "10",
+            birth_month: "5",
+            birth_year: "1990",
+            firstname: user.firstName,
+            lastname: user.lastName,
+            company: "",
+            address1: user.address,
+            address2: "",
+            country: user.country,
+            zipcode: user.zipcode,
+            state: user.state,
+            city: user.city,
+            mobile_number: user.mobileNumber,
+        },
+    }).its("body").should("include", "User created!");
+});
+
+// Deletes a test account through the public API (cleanup).
+Cypress.Commands.add("deleteUserApi", (email, password) => {
+    cy.request({
+        method: "DELETE",
+        url: "/api/deleteAccount",
+        form: true,
+        body: { email, password },
     });
-
-    ticketsPage.Agree.check();
-    ticketsPage.SubmitButton.click();
-})
+});
